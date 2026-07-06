@@ -1,0 +1,258 @@
+<!doctype html><html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ÉLAN — Checkout</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+<link rel="stylesheet" href="styles.css">
+</head><body>
+
+<div class="demobar"><div class="container">
+  <b>ÉLAN Prototype</b>
+  <a href="index.html">Home</a><a href="shop.html">Shop</a><a href="product.html">Product</a><a href="checkout.html" class="on">Checkout</a><a href="account.html">My Account</a>
+  <span class="sep"></span>
+  <a href="admin-dashboard.html">Admin</a><a href="admin-products.html">Products</a><a href="admin-orders.html">Orders</a><a href="admin-customers.html">Customers &amp; Marketing</a>
+  <span class="sep"></span><a href="workflow.html">Workflow A→Z</a>
+  <small>Static demo · for client review</small>
+</div></div>
+
+<header class="snav"><div class="container">
+  <a href="index.html" class="brand">ÉL<span>A</span>N</a>
+  <nav><a href="index.html">Home</a><a href="shop.html">Shop</a><a href="shop.html">Women</a><a href="shop.html">Men</a><a href="#">About</a></nav>
+  <div class="icons">
+    <a href="#"><i class="fa-solid fa-magnifying-glass"></i></a>
+    <a href="account.html"><i class="fa-regular fa-user"></i></a>
+    <a href="account.html"><i class="fa-regular fa-heart"></i></a>
+    <a href="checkout.html"><i class="fa-solid fa-bag-shopping"></i><span class="cartn">3</span></a>
+  </div>
+</div></header>
+
+<div class="container" style="padding-top:30px">
+  <div class="cellmuted"><a href="index.html">Home</a> / <a href="shop.html">Shop</a> / <b style="color:var(--ink)">Checkout</b></div>
+  <h1 style="font-size:40px;margin:8px 0 20px">Checkout</h1>
+
+  <!-- step indicator -->
+  <div style="display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin-bottom:32px">
+    <div style="display:flex;align-items:center;gap:10px">
+      <span style="width:30px;height:30px;border-radius:50%;background:var(--accent);color:#fff;font-weight:700;font-size:13px;display:flex;align-items:center;justify-content:center">1</span>
+      <span style="font-weight:600;font-size:14px;color:var(--ink)">Cart</span>
+    </div>
+    <span style="flex:0 0 34px;height:2px;background:var(--accent);border-radius:2px"></span>
+    <div style="display:flex;align-items:center;gap:10px">
+      <span style="width:30px;height:30px;border-radius:50%;background:var(--accent);color:#fff;font-weight:700;font-size:13px;display:flex;align-items:center;justify-content:center">2</span>
+      <span style="font-weight:600;font-size:14px;color:var(--ink)">Details</span>
+    </div>
+    <span style="flex:0 0 34px;height:2px;background:var(--accent);border-radius:2px"></span>
+    <div style="display:flex;align-items:center;gap:10px">
+      <span style="width:30px;height:30px;border-radius:50%;background:var(--accent);color:#fff;font-weight:700;font-size:13px;display:flex;align-items:center;justify-content:center">3</span>
+      <span style="font-weight:600;font-size:14px;color:var(--ink)">Payment</span>
+    </div>
+    <span style="flex:0 0 34px;height:2px;background:var(--line2);border-radius:2px"></span>
+    <div style="display:flex;align-items:center;gap:10px">
+      <span style="width:30px;height:30px;border-radius:50%;background:#fff;border:2px solid var(--line2);color:var(--muted);font-weight:700;font-size:13px;display:flex;align-items:center;justify-content:center">4</span>
+      <span style="font-weight:600;font-size:14px;color:var(--muted)">Confirmation</span>
+    </div>
+  </div>
+
+  <div style="display:grid;grid-template-columns:1.63fr 1fr;gap:26px;align-items:start;padding-bottom:70px" class="co-grid">
+
+    <!-- ============ LEFT ============ -->
+    <div>
+
+      <!-- Your bag -->
+      <div class="card" style="margin-bottom:22px">
+        <div class="card-hd"><h3>Your bag (3 items)</h3><a href="shop.html" class="cellmuted" style="color:var(--accent);font-weight:600">Continue shopping</a></div>
+        <div class="card-bd" style="padding:0">
+
+          <!-- item 1 -->
+          <div style="display:flex;align-items:center;gap:16px;padding:18px 20px;border-bottom:1px solid var(--line)">
+            <img src="images/u1.jpg" alt="" style="width:70px;height:88px;border-radius:9px;object-fit:cover;flex:0 0 auto">
+            <div style="flex:1;min-width:0">
+              <div style="font-family:var(--serif);font-size:17px;font-weight:600">Linen Blend Shirt</div>
+              <div class="cellmuted" style="margin-top:2px">Sand · M</div>
+              <a href="#" class="cellmuted" style="color:var(--bad);display:inline-flex;align-items:center;gap:5px;margin-top:8px;font-size:12.5px"><i class="fa-solid fa-xmark"></i> Remove</a>
+            </div>
+            <div style="display:flex;align-items:center;border:1px solid var(--line2);border-radius:9px;overflow:hidden;flex:0 0 auto">
+              <span style="width:34px;height:38px;display:flex;align-items:center;justify-content:center;color:var(--muted);cursor:pointer">−</span>
+              <span style="width:32px;text-align:center;font-weight:600;font-size:14px">1</span>
+              <span style="width:34px;height:38px;display:flex;align-items:center;justify-content:center;color:var(--muted);cursor:pointer">+</span>
+            </div>
+            <div style="width:64px;text-align:right;font-weight:700;font-size:15px;flex:0 0 auto">$68</div>
+          </div>
+
+          <!-- item 2 -->
+          <div style="display:flex;align-items:center;gap:16px;padding:18px 20px;border-bottom:1px solid var(--line)">
+            <img src="images/u12.jpg" alt="" style="width:70px;height:88px;border-radius:9px;object-fit:cover;flex:0 0 auto">
+            <div style="flex:1;min-width:0">
+              <div style="font-family:var(--serif);font-size:17px;font-weight:600">Wide-Leg Trousers</div>
+              <div class="cellmuted" style="margin-top:2px">Black · S</div>
+              <a href="#" class="cellmuted" style="color:var(--bad);display:inline-flex;align-items:center;gap:5px;margin-top:8px;font-size:12.5px"><i class="fa-solid fa-xmark"></i> Remove</a>
+            </div>
+            <div style="display:flex;align-items:center;border:1px solid var(--line2);border-radius:9px;overflow:hidden;flex:0 0 auto">
+              <span style="width:34px;height:38px;display:flex;align-items:center;justify-content:center;color:var(--muted);cursor:pointer">−</span>
+              <span style="width:32px;text-align:center;font-weight:600;font-size:14px">1</span>
+              <span style="width:34px;height:38px;display:flex;align-items:center;justify-content:center;color:var(--muted);cursor:pointer">+</span>
+            </div>
+            <div style="width:64px;text-align:right;font-weight:700;font-size:15px;flex:0 0 auto">$92</div>
+          </div>
+
+          <!-- item 3 -->
+          <div style="display:flex;align-items:center;gap:16px;padding:18px 20px">
+            <img src="images/u9.jpg" alt="" style="width:70px;height:88px;border-radius:9px;object-fit:cover;flex:0 0 auto">
+            <div style="flex:1;min-width:0">
+              <div style="font-family:var(--serif);font-size:17px;font-weight:600">Cashmere Sweater</div>
+              <div class="cellmuted" style="margin-top:2px">Camel · M</div>
+              <a href="#" class="cellmuted" style="color:var(--bad);display:inline-flex;align-items:center;gap:5px;margin-top:8px;font-size:12.5px"><i class="fa-solid fa-xmark"></i> Remove</a>
+            </div>
+            <div style="display:flex;align-items:center;border:1px solid var(--line2);border-radius:9px;overflow:hidden;flex:0 0 auto">
+              <span style="width:34px;height:38px;display:flex;align-items:center;justify-content:center;color:var(--muted);cursor:pointer">−</span>
+              <span style="width:32px;text-align:center;font-weight:600;font-size:14px">1</span>
+              <span style="width:34px;height:38px;display:flex;align-items:center;justify-content:center;color:var(--muted);cursor:pointer">+</span>
+            </div>
+            <div style="width:64px;text-align:right;font-weight:700;font-size:15px;flex:0 0 auto">$145</div>
+          </div>
+
+        </div>
+      </div>
+
+      <!-- Delivery address -->
+      <div class="card" style="margin-bottom:22px">
+        <div class="card-hd"><h3>Delivery address</h3><span class="badge b-neutral"><i class="fa-solid fa-location-dot"></i> Shipping to</span></div>
+        <div class="card-bd">
+          <div class="field"><label>Full name</label><input type="text" value="Amelia Hartley" placeholder="Full name"></div>
+          <div class="row2">
+            <div class="field"><label>Email</label><input type="email" value="amelia.h@example.com" placeholder="you@example.com"></div>
+            <div class="field"><label>Phone</label><input type="tel" value="+1 (415) 555-0182" placeholder="Phone number"></div>
+          </div>
+          <div class="field"><label>Address line 1</label><input type="text" value="128 Waverly Place, Apt 4B" placeholder="Street address"></div>
+          <div class="row2">
+            <div class="field"><label>City</label><input type="text" value="San Francisco" placeholder="City"></div>
+            <div class="field"><label>Postal code</label><input type="text" value="94108" placeholder="Postal code"></div>
+          </div>
+          <div class="field" style="margin-bottom:20px"><label>Country</label>
+            <select>
+              <option>United States</option><option>United Kingdom</option><option>Canada</option>
+              <option>Australia</option><option>Germany</option><option>France</option>
+            </select>
+          </div>
+
+          <label style="display:block;font-size:13px;font-weight:600;margin-bottom:10px">Delivery method</label>
+          <label style="display:flex;align-items:center;gap:14px;border:1px solid var(--accent);background:var(--accent-sf);border-radius:11px;padding:14px 16px;margin-bottom:10px;cursor:pointer">
+            <input type="radio" name="ship" checked style="accent-color:var(--accent)">
+            <span style="flex:1"><b style="font-size:14px">Standard delivery</b><span class="cellmuted" style="display:block">2–4 business days</span></span>
+            <span class="badge b-ok">Free</span>
+          </label>
+          <label style="display:flex;align-items:center;gap:14px;border:1px solid var(--line2);border-radius:11px;padding:14px 16px;cursor:pointer">
+            <input type="radio" name="ship" style="accent-color:var(--accent)">
+            <span style="flex:1"><b style="font-size:14px">Express delivery</b><span class="cellmuted" style="display:block">Next business day</span></span>
+            <span style="font-weight:700;font-size:14px">$12</span>
+          </label>
+        </div>
+      </div>
+
+      <!-- Payment -->
+      <div class="card">
+        <div class="card-hd"><h3>Payment</h3><span class="badge b-ok"><i class="fa-solid fa-lock"></i> Secure</span></div>
+        <div class="card-bd">
+          <!-- radio tabs -->
+          <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-bottom:22px">
+            <label style="display:flex;align-items:center;justify-content:center;gap:9px;border:1px solid var(--accent);background:var(--accent-sf);border-radius:11px;padding:13px;cursor:pointer;font-weight:600;font-size:13.5px">
+              <input type="radio" name="pay" checked style="accent-color:var(--accent)"> <i class="fa-regular fa-credit-card"></i> Card
+            </label>
+            <label style="display:flex;align-items:center;justify-content:center;gap:9px;border:1px solid var(--line2);border-radius:11px;padding:13px;cursor:pointer;font-weight:600;font-size:13.5px;color:#44403c">
+              <input type="radio" name="pay" style="accent-color:var(--accent)"> <i class="fa-brands fa-paypal"></i> PayPal
+            </label>
+            <label style="display:flex;align-items:center;justify-content:center;gap:9px;border:1px solid var(--line2);border-radius:11px;padding:13px;cursor:pointer;font-weight:600;font-size:13.5px;color:#44403c">
+              <input type="radio" name="pay" style="accent-color:var(--accent)"> <i class="fa-solid fa-money-bill-wave"></i> Cash
+            </label>
+          </div>
+
+          <div class="field"><label>Card number</label>
+            <div style="position:relative">
+              <input type="text" value="4242 4242 4242 4242" placeholder="1234 5678 9012 3456" style="padding-right:96px">
+              <span style="position:absolute;right:12px;top:9px;display:flex;gap:6px;color:#44403c;font-size:22px"><i class="fa-brands fa-cc-visa"></i><i class="fa-brands fa-cc-mastercard"></i></span>
+            </div>
+          </div>
+          <div class="row2">
+            <div class="field"><label>Expiry</label><input type="text" value="08 / 28" placeholder="MM / YY"></div>
+            <div class="field"><label>CVC</label><input type="text" value="•••" placeholder="123"></div>
+          </div>
+          <div class="field" style="margin-bottom:12px"><label>Name on card</label><input type="text" value="Amelia Hartley" placeholder="Name on card"></div>
+          <div class="cellmuted" style="display:flex;align-items:center;gap:8px"><i class="fa-solid fa-lock" style="color:var(--ok)"></i> Your payment is encrypted and secured with 256-bit SSL.</div>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- ============ RIGHT ============ -->
+    <div style="position:sticky;top:130px">
+      <div class="card">
+        <div class="card-hd"><h3>Order summary</h3></div>
+        <div class="card-bd">
+
+          <!-- condensed items -->
+          <div style="display:flex;align-items:center;gap:12px;margin-bottom:14px">
+            <img src="images/u1.jpg" alt="" style="width:46px;height:56px;border-radius:7px;object-fit:cover">
+            <div style="flex:1;min-width:0"><div style="font-weight:600;font-size:13.5px">Linen Blend Shirt</div><div class="cellmuted" style="font-size:12px">Sand · M · Qty 1</div></div>
+            <div style="font-weight:700;font-size:14px">$68</div>
+          </div>
+          <div style="display:flex;align-items:center;gap:12px;margin-bottom:14px">
+            <img src="images/u12.jpg" alt="" style="width:46px;height:56px;border-radius:7px;object-fit:cover">
+            <div style="flex:1;min-width:0"><div style="font-weight:600;font-size:13.5px">Wide-Leg Trousers</div><div class="cellmuted" style="font-size:12px">Black · S · Qty 1</div></div>
+            <div style="font-weight:700;font-size:14px">$92</div>
+          </div>
+          <div style="display:flex;align-items:center;gap:12px;padding-bottom:16px;border-bottom:1px solid var(--line)">
+            <img src="images/u9.jpg" alt="" style="width:46px;height:56px;border-radius:7px;object-fit:cover">
+            <div style="flex:1;min-width:0"><div style="font-weight:600;font-size:13.5px">Cashmere Sweater</div><div class="cellmuted" style="font-size:12px">Camel · M · Qty 1</div></div>
+            <div style="font-weight:700;font-size:14px">$145</div>
+          </div>
+
+          <!-- promo -->
+          <div style="display:flex;gap:8px;margin:16px 0 10px">
+            <input type="text" value="WELCOME15" placeholder="Promo code" style="flex:1;border:1px solid var(--line2);border-radius:9px;padding:10px 13px;font-family:var(--sans);font-size:14px;background:#fff;text-transform:uppercase">
+            <button class="btn btn-o btn-sm">Apply</button>
+          </div>
+          <div style="display:flex;align-items:center;gap:8px;color:var(--ok);font-size:13px;font-weight:600;margin-bottom:16px">
+            <i class="fa-solid fa-circle-check"></i> WELCOME15 applied · −$45.75
+          </div>
+
+          <!-- totals -->
+          <div style="display:flex;justify-content:space-between;font-size:14px;padding:6px 0"><span class="muted">Subtotal</span><span style="font-weight:600">$305.00</span></div>
+          <div style="display:flex;justify-content:space-between;font-size:14px;padding:6px 0"><span class="muted">Shipping</span><span style="font-weight:600;color:var(--ok)">Free</span></div>
+          <div style="display:flex;justify-content:space-between;font-size:14px;padding:6px 0"><span class="muted">Discount</span><span style="font-weight:600;color:var(--ok)">−$45.75</span></div>
+          <div style="display:flex;justify-content:space-between;font-size:14px;padding:6px 0"><span class="muted">Tax</span><span style="font-weight:600">$20.90</span></div>
+          <div style="border-top:1px solid var(--line);margin-top:10px;padding-top:14px;display:flex;justify-content:space-between;align-items:baseline">
+            <span style="font-family:var(--serif);font-size:20px;font-weight:600">Total</span>
+            <span style="font-family:var(--serif);font-size:26px;font-weight:700">$280.15</span>
+          </div>
+
+          <a href="#" class="btn btn-p btn-lg" style="width:100%;justify-content:center;margin-top:18px">Place order <i class="fa-solid fa-arrow-right"></i></a>
+
+          <!-- trust icons -->
+          <div style="display:flex;justify-content:space-between;gap:8px;margin-top:20px;text-align:center">
+            <div style="flex:1"><i class="fa-solid fa-rotate-left" style="font-size:18px;color:var(--accent)"></i><div class="cellmuted" style="font-size:11.5px;margin-top:6px">Free returns</div></div>
+            <div style="flex:1"><i class="fa-solid fa-shield-halved" style="font-size:18px;color:var(--accent)"></i><div class="cellmuted" style="font-size:11.5px;margin-top:6px">Secure payment</div></div>
+            <div style="flex:1"><i class="fa-solid fa-truck-fast" style="font-size:18px;color:var(--accent)"></i><div class="cellmuted" style="font-size:11.5px;margin-top:6px">2-day delivery</div></div>
+          </div>
+
+        </div>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+<footer class="foot"><div class="container">
+  <div class="cols">
+    <div><div class="brand" style="font-family:var(--serif);font-size:26px">ÉL<span style="color:var(--accent)">A</span>N</div>
+      <p style="max-width:280px">Modern apparel for everyday life. Designed in-house, delivered with care.</p></div>
+    <div><h4>Shop</h4><a href="shop.html">Women</a><a href="shop.html">Men</a><a href="shop.html">New in</a><a href="shop.html">Sale</a></div>
+    <div><h4>Help</h4><a href="account.html">My account</a><a href="account.html">Track order</a><a href="account.html">Returns</a><a href="#">Contact</a></div>
+    <div><h4>Newsletter</h4><p style="margin-bottom:12px">New arrivals &amp; offers, straight to your inbox.</p>
+      <div style="display:flex;gap:8px"><input style="flex:1;border:none;border-radius:8px;padding:10px 12px" placeholder="Email address"><button class="btn btn-a btn-sm">Join</button></div></div>
+  </div>
+  <div class="bot"><span>© 2026 ÉLAN Apparel · Prototype</span><span>Instagram · Facebook · TikTok · Pinterest</span></div>
+</div></footer>
+
+<style>@media(max-width:1000px){.co-grid{grid-template-columns:1fr!important}.co-grid > div:last-child{position:static!important}}</style>
+</body></html>

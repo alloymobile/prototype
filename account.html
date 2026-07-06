@@ -1,0 +1,222 @@
+<!doctype html><html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ÉLAN — My Account</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+<link rel="stylesheet" href="styles.css">
+</head><body>
+
+<div class="demobar"><div class="container">
+  <b>ÉLAN Prototype</b>
+  <a href="index.html">Home</a><a href="shop.html">Shop</a><a href="product.html">Product</a><a href="checkout.html">Checkout</a><a href="account.html" class="on">My Account</a>
+  <span class="sep"></span>
+  <a href="admin-dashboard.html">Admin</a><a href="admin-products.html">Products</a><a href="admin-orders.html">Orders</a><a href="admin-customers.html">Customers &amp; Marketing</a>
+  <span class="sep"></span><a href="workflow.html">Workflow A→Z</a>
+  <small>Static demo · for client review</small>
+</div></div>
+
+<header class="snav"><div class="container">
+  <a href="index.html" class="brand">ÉL<span>A</span>N</a>
+  <nav><a href="index.html">Home</a><a href="shop.html">Shop</a><a href="shop.html">Women</a><a href="shop.html">Men</a><a href="#">About</a></nav>
+  <div class="icons">
+    <a href="#"><i class="fa-solid fa-magnifying-glass"></i></a>
+    <a href="account.html"><i class="fa-regular fa-user"></i></a>
+    <a href="account.html"><i class="fa-regular fa-heart"></i></a>
+    <a href="checkout.html"><i class="fa-solid fa-bag-shopping"></i><span class="cartn">3</span></a>
+  </div>
+</div></header>
+
+<div class="container" style="padding-top:26px">
+  <div class="cellmuted"><a href="index.html">Home</a> / <b style="color:var(--ink)">My Account</b></div>
+</div>
+
+<div class="container" style="padding:22px 24px 60px">
+  <div style="display:grid;grid-template-columns:250px 1fr;gap:28px;align-items:start">
+
+    <!-- LEFT: account nav -->
+    <aside class="card" style="position:sticky;top:126px">
+      <div class="card-bd" style="display:flex;align-items:center;gap:12px;border-bottom:1px solid var(--line)">
+        <img class="avat" style="width:46px;height:46px" src="https://ui-avatars.com/api/?name=Sofia+Reyes&background=a8735a&color=fff" alt="">
+        <div>
+          <div style="font-weight:700">Sofia Reyes</div>
+          <div class="cellmuted">Member since 2023</div>
+        </div>
+      </div>
+      <nav style="padding:8px 0">
+        <a href="account.html" style="display:flex;align-items:center;gap:12px;padding:11px 20px;font-size:14px;font-weight:700;color:var(--accent-dk);background:var(--accent-sf);border-left:3px solid var(--accent)"><i class="fa-solid fa-gauge" style="width:18px;text-align:center"></i> Overview</a>
+        <a href="account.html" style="display:flex;align-items:center;gap:12px;padding:11px 20px;font-size:14px;color:#44403c;border-left:3px solid transparent"><i class="fa-solid fa-box" style="width:18px;text-align:center"></i> My Orders</a>
+        <a href="account.html" style="display:flex;align-items:center;gap:12px;padding:11px 20px;font-size:14px;color:#44403c;border-left:3px solid transparent"><i class="fa-solid fa-truck-fast" style="width:18px;text-align:center"></i> Track Order</a>
+        <a href="account.html" style="display:flex;align-items:center;gap:12px;padding:11px 20px;font-size:14px;color:#44403c;border-left:3px solid transparent"><i class="fa-solid fa-rotate-left" style="width:18px;text-align:center"></i> Returns &amp; Exchanges</a>
+        <a href="account.html" style="display:flex;align-items:center;gap:12px;padding:11px 20px;font-size:14px;color:#44403c;border-left:3px solid transparent"><i class="fa-regular fa-heart" style="width:18px;text-align:center"></i> Wishlist</a>
+        <a href="account.html" style="display:flex;align-items:center;gap:12px;padding:11px 20px;font-size:14px;color:#44403c;border-left:3px solid transparent"><i class="fa-solid fa-location-dot" style="width:18px;text-align:center"></i> Addresses</a>
+        <a href="account.html" style="display:flex;align-items:center;gap:12px;padding:11px 20px;font-size:14px;color:#44403c;border-left:3px solid transparent"><i class="fa-regular fa-credit-card" style="width:18px;text-align:center"></i> Payment Methods</a>
+        <a href="account.html" style="display:flex;align-items:center;gap:12px;padding:11px 20px;font-size:14px;color:#44403c;border-left:3px solid transparent"><i class="fa-regular fa-user" style="width:18px;text-align:center"></i> Profile</a>
+        <a href="index.html" style="display:flex;align-items:center;gap:12px;padding:11px 20px;font-size:14px;color:var(--bad);border-left:3px solid transparent;border-top:1px solid var(--line);margin-top:6px"><i class="fa-solid fa-arrow-right-from-bracket" style="width:18px;text-align:center"></i> Sign out</a>
+      </nav>
+    </aside>
+
+    <!-- RIGHT: main -->
+    <main>
+      <h1 style="font-size:34px;margin-bottom:4px">Hello, Sofia 👋</h1>
+      <p class="muted" style="margin-bottom:22px">Here's what's happening with your orders and saved pieces.</p>
+
+      <!-- stat tiles -->
+      <div class="grid3" style="margin-bottom:22px">
+        <div class="stat"><div class="st-top"><div class="ic" style="background:var(--accent)"><i class="fa-solid fa-box"></i></div></div><div class="lbl">Orders</div><div class="val">12</div><div class="chg up">2 active right now</div></div>
+        <div class="stat"><div class="st-top"><div class="ic" style="background:#8a5a44"><i class="fa-regular fa-heart"></i></div></div><div class="lbl">Wishlist</div><div class="val">8</div><div class="chg muted" style="color:var(--muted)">3 back in stock</div></div>
+        <div class="stat"><div class="st-top"><div class="ic" style="background:var(--ok)"><i class="fa-solid fa-wallet"></i></div></div><div class="lbl">Store credit</div><div class="val">$25</div><div class="chg muted" style="color:var(--muted)">Applied at checkout</div></div>
+      </div>
+
+      <!-- Track order -->
+      <div class="card" style="margin-bottom:22px">
+        <div class="card-hd">
+          <h3>Track your order · #ELN-20418</h3>
+          <span class="badge b-info"><i class="fa-solid fa-truck-fast"></i> In transit</span>
+        </div>
+        <div class="card-bd" style="display:grid;grid-template-columns:230px 1fr;gap:28px">
+          <div>
+            <div style="display:flex;gap:10px;margin-bottom:16px">
+              <img src="images/u1.jpg" style="width:64px;height:78px;border-radius:8px;object-fit:cover" alt="">
+              <img src="images/u12.jpg" style="width:64px;height:78px;border-radius:8px;object-fit:cover" alt="">
+              <div style="width:64px;height:78px;border-radius:8px;background:var(--sand);display:flex;align-items:center;justify-content:center;font-weight:700;color:var(--muted)">+1</div>
+            </div>
+            <div style="border:1px solid var(--line);border-radius:11px;padding:14px;background:var(--cream)">
+              <div class="cellmuted">Estimated delivery</div>
+              <div class="serif" style="font-size:22px;margin:2px 0 2px">Fri, Mar 7</div>
+              <div class="cellmuted">by 8:00 PM · BlueDart</div>
+              <div style="margin-top:12px"><span class="cellmuted">AWB</span> <b>77-CH-77channels</b></div>
+            </div>
+            <a href="#" class="btn btn-a btn-sm" style="margin-top:14px;width:100%;justify-content:center">Track on courier site <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+          </div>
+
+          <div class="tl">
+            <div class="step done"><div class="dot"></div><div class="t">Order placed</div><div class="d">Mar 3, 2026 · 10:24 AM</div></div>
+            <div class="step done"><div class="dot"></div><div class="t">Payment confirmed</div><div class="d">Mar 3, 2026 · 10:24 AM · Visa •• 4821</div></div>
+            <div class="step done"><div class="dot"></div><div class="t">Packed</div><div class="d">Mar 4, 2026 · 9:12 AM · ÉLAN Fulfilment, Mumbai</div></div>
+            <div class="step done"><div class="dot"></div><div class="t">Shipped — courier BlueDart, AWB 77channels</div><div class="d">Mar 5, 2026 · 6:40 PM · Left origin facility</div></div>
+            <div class="step now"><div class="dot"></div><div class="t">Out for delivery <span class="badge b-accent" style="margin-left:6px">Now</span></div><div class="d">Mar 6, 2026 · 7:58 AM · With delivery agent, Bandra hub</div></div>
+            <div class="step"><div class="dot"></div><div class="t" style="color:var(--muted)">Delivered</div><div class="d">Expected Fri, Mar 7</div></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Recent orders -->
+      <div class="card" style="margin-bottom:22px">
+        <div class="card-hd">
+          <h3>Recent orders</h3>
+          <a href="account.html" class="cellmuted" style="color:var(--accent-dk);font-weight:600">View all orders →</a>
+        </div>
+        <table class="tbl">
+          <thead><tr><th>Order</th><th>Date</th><th>Items</th><th>Total</th><th>Status</th><th>Action</th></tr></thead>
+          <tbody>
+            <tr>
+              <td><b>#ELN-20418</b></td>
+              <td class="cellmuted">Mar 3, 2026</td>
+              <td>3 items</td>
+              <td><b>$228.00</b></td>
+              <td><span class="badge b-info">In transit</span></td>
+              <td><a href="account.html" style="color:var(--accent-dk);font-weight:600">View</a></td>
+            </tr>
+            <tr>
+              <td><b>#ELN-20390</b></td>
+              <td class="cellmuted">Feb 18, 2026</td>
+              <td>1 item</td>
+              <td><b>$145.00</b></td>
+              <td><span class="badge b-ok">Delivered</span></td>
+              <td><a href="account.html" style="color:var(--accent-dk);font-weight:600">View</a> · <a href="account.html" class="cellmuted">Return</a></td>
+            </tr>
+            <tr>
+              <td><b>#ELN-20355</b></td>
+              <td class="cellmuted">Feb 2, 2026</td>
+              <td>4 items</td>
+              <td><b>$396.00</b></td>
+              <td><span class="badge b-ok">Delivered</span></td>
+              <td><a href="account.html" style="color:var(--accent-dk);font-weight:600">View</a> · <a href="account.html" class="cellmuted">Return</a></td>
+            </tr>
+            <tr>
+              <td><b>#ELN-20301</b></td>
+              <td class="cellmuted">Jan 14, 2026</td>
+              <td>2 items</td>
+              <td><b>$176.00</b></td>
+              <td><span class="badge b-warn">Returned</span></td>
+              <td><a href="account.html" style="color:var(--accent-dk);font-weight:600">View</a></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <!-- Wishlist -->
+      <div class="card" style="margin-bottom:22px">
+        <div class="card-hd">
+          <h3>Your wishlist</h3>
+          <a href="shop.html" class="cellmuted" style="color:var(--accent-dk);font-weight:600">Browse more →</a>
+        </div>
+        <div class="card-bd">
+          <div class="pgrid">
+            <div class="pcard"><div class="ph"><span class="flag badge b-accent">New</span><span class="fav"><i class="fa-solid fa-heart" style="color:var(--accent)"></i></span><a href="product.html"><img src="images/u6.jpg" alt=""></a></div>
+              <div class="pb"><div class="pcat">Outerwear</div><div class="pname"><a href="product.html">Tailored Wool Blazer</a></div><div class="price">$220</div>
+                <div class="swatches"><span class="sw" style="background:#2b2622"></span><span class="sw" style="background:#6b5844"></span></div></div></div>
+            <div class="pcard"><div class="ph"><span class="fav"><i class="fa-solid fa-heart" style="color:var(--accent)"></i></span><a href="product.html"><img src="images/u7.jpg" alt=""></a></div>
+              <div class="pb"><div class="pcat">Dresses</div><div class="pname"><a href="product.html">Cotton Poplin Dress</a></div><div class="price">$110</div>
+                <div class="swatches"><span class="sw" style="background:#fff;border-color:#ddd"></span><span class="sw" style="background:#a8735a"></span></div></div></div>
+            <div class="pcard"><div class="ph"><span class="fav"><i class="fa-solid fa-heart" style="color:var(--accent)"></i></span><a href="product.html"><img src="images/u8.jpg" alt=""></a></div>
+              <div class="pb"><div class="pcat">Skirts</div><div class="pname"><a href="product.html">Silk Slip Skirt</a></div><div class="price">$88</div>
+                <div class="swatches"><span class="sw" style="background:#c2b6a3"></span><span class="sw" style="background:#33312e"></span></div></div></div>
+            <div class="pcard"><div class="ph"><span class="flag badge b-warn">Low stock</span><span class="fav"><i class="fa-solid fa-heart" style="color:var(--accent)"></i></span><a href="product.html"><img src="images/u13.jpg" alt=""></a></div>
+              <div class="pb"><div class="pcat">Outerwear</div><div class="pname"><a href="product.html">Oversized Denim Jacket</a></div><div class="price">$128</div>
+                <div class="swatches"><span class="sw" style="background:#4a6785"></span></div></div></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Saved addresses -->
+      <div class="card">
+        <div class="card-hd">
+          <h3>Saved addresses</h3>
+          <a href="account.html" class="cellmuted" style="color:var(--accent-dk);font-weight:600"><i class="fa-solid fa-plus"></i> Add new</a>
+        </div>
+        <div class="card-bd">
+          <div class="row2">
+            <div style="border:1px solid var(--line2);border-radius:11px;padding:18px">
+              <div style="display:flex;align-items:center;gap:8px;margin-bottom:8px">
+                <span class="badge b-accent">Home</span><span class="badge b-neutral">Default</span>
+              </div>
+              <div style="font-weight:700;margin-bottom:2px">Sofia Reyes</div>
+              <div class="cellmuted" style="line-height:1.6">14 Carter Road, Apt 3B<br>Bandra West, Mumbai 400050<br>Maharashtra, India<br>+91 98200 44821</div>
+              <div style="margin-top:14px;display:flex;gap:16px">
+                <a href="account.html" style="color:var(--accent-dk);font-weight:600;font-size:13px"><i class="fa-solid fa-pen"></i> Edit</a>
+                <a href="account.html" class="cellmuted" style="font-size:13px"><i class="fa-regular fa-trash-can"></i> Delete</a>
+              </div>
+            </div>
+            <div style="border:1px solid var(--line2);border-radius:11px;padding:18px">
+              <div style="display:flex;align-items:center;gap:8px;margin-bottom:8px">
+                <span class="badge b-neutral">Office</span>
+              </div>
+              <div style="font-weight:700;margin-bottom:2px">Sofia Reyes</div>
+              <div class="cellmuted" style="line-height:1.6">Meridian Tower, 9th Floor<br>Andheri–Kurla Road, Andheri East<br>Mumbai 400059, Maharashtra, India<br>+91 98200 44821</div>
+              <div style="margin-top:14px;display:flex;gap:16px">
+                <a href="account.html" style="color:var(--accent-dk);font-weight:600;font-size:13px"><i class="fa-solid fa-pen"></i> Edit</a>
+                <a href="account.html" class="cellmuted" style="font-size:13px"><i class="fa-regular fa-trash-can"></i> Delete</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </main>
+  </div>
+</div>
+
+<footer class="foot"><div class="container">
+  <div class="cols">
+    <div><div class="brand" style="font-family:var(--serif);font-size:26px">ÉL<span style="color:var(--accent)">A</span>N</div>
+      <p style="max-width:280px">Modern apparel for everyday life. Designed in-house, delivered with care.</p></div>
+    <div><h4>Shop</h4><a href="shop.html">Women</a><a href="shop.html">Men</a><a href="shop.html">New in</a><a href="shop.html">Sale</a></div>
+    <div><h4>Help</h4><a href="account.html">My account</a><a href="account.html">Track order</a><a href="account.html">Returns</a><a href="#">Contact</a></div>
+    <div><h4>Newsletter</h4><p style="margin-bottom:12px">New arrivals &amp; offers, straight to your inbox.</p>
+      <div style="display:flex;gap:8px"><input style="flex:1;border:none;border-radius:8px;padding:10px 12px" placeholder="Email address"><button class="btn btn-a btn-sm">Join</button></div></div>
+  </div>
+  <div class="bot"><span>© 2026 ÉLAN Apparel · Prototype</span><span>Instagram · Facebook · TikTok · Pinterest</span></div>
+</div></footer>
+</body></html>

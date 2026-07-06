@@ -1,0 +1,200 @@
+<!doctype html><html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ÉLAN — Admin · Dashboard</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+<link rel="stylesheet" href="styles.css">
+</head><body>
+
+<div class="demobar"><div class="container">
+  <b>ÉLAN Prototype</b>
+  <a href="index.html">Home</a><a href="shop.html">Shop</a><a href="product.html">Product</a><a href="checkout.html">Checkout</a><a href="account.html">My Account</a>
+  <span class="sep"></span>
+  <a href="admin-dashboard.html" class="on">Admin</a><a href="admin-products.html">Products</a><a href="admin-orders.html">Orders</a><a href="admin-customers.html">Customers &amp; Marketing</a>
+  <span class="sep"></span><a href="workflow.html">Workflow A→Z</a>
+  <small>Static demo · for client review</small>
+</div></div>
+<div class="admin">
+  <aside class="side">
+    <div class="lg">ÉL<span>A</span>N</div><span class="badge-admin">ADMIN CONSOLE</span>
+    <div class="grp">Overview</div><a href="admin-dashboard.html" class="on"><i class="fa-solid fa-chart-line"></i> Dashboard</a>
+    <div class="grp">Catalog</div><a href="admin-products.html"><i class="fa-solid fa-shirt"></i> Products</a><a href="admin-products.html"><i class="fa-solid fa-boxes-stacked"></i> Inventory</a>
+    <div class="grp">Sell</div><a href="admin-orders.html"><i class="fa-solid fa-receipt"></i> Orders</a><a href="admin-orders.html"><i class="fa-solid fa-truck-fast"></i> Fulfillment</a>
+    <div class="grp">Grow</div><a href="admin-customers.html"><i class="fa-solid fa-users"></i> Customers (CRM)</a><a href="admin-customers.html"><i class="fa-solid fa-bullhorn"></i> Marketing &amp; Social</a>
+    <div class="grp">System</div><a href="#"><i class="fa-solid fa-gear"></i> Settings</a>
+  </aside>
+  <div class="main">
+    <div class="topbar"><h1>Dashboard</h1>
+      <div class="search"><i class="fa-solid fa-magnifying-glass"></i><input placeholder="Search orders, products, customers…"></div>
+      <div class="tr"><i class="fa-regular fa-bell"></i><div class="who"><img src="https://ui-avatars.com/api/?name=Tapas+M&background=a8735a&color=fff" alt=""><div style="font-size:13px;line-height:1.2"><b>Tapas M.</b><br><span class="cellmuted">Owner</span></div></div></div>
+    </div>
+    <div class="content">
+
+      <div style="display:flex;align-items:flex-end;justify-content:space-between;gap:16px;flex-wrap:wrap;margin-bottom:20px">
+        <div>
+          <h2 style="font-size:24px">Good morning, Tapas — here’s your store today</h2>
+          <div class="muted" style="font-size:13.5px;margin-top:3px"><i class="fa-regular fa-calendar" style="margin-right:6px"></i>Monday, July 6, 2026 · 9:12 AM</div>
+        </div>
+        <div style="display:flex;align-items:center;gap:9px">
+          <span class="cellmuted">Range</span>
+          <select style="border:1px solid var(--line2);border-radius:9px;padding:9px 13px;font-family:var(--sans);font-size:14px;background:#fff">
+            <option>Last 30 days</option><option>Last 7 days</option><option>This quarter</option><option>Year to date</option>
+          </select>
+        </div>
+      </div>
+
+      <div class="stats">
+        <div class="stat">
+          <div class="st-top"><div class="ic" style="background:var(--accent)"><i class="fa-solid fa-coins"></i></div><span class="chg up"><i class="fa-solid fa-arrow-up"></i> 12.4%</span></div>
+          <div class="lbl">Revenue</div><div class="val">$48,920</div>
+        </div>
+        <div class="stat">
+          <div class="st-top"><div class="ic" style="background:#2b6cb0"><i class="fa-solid fa-receipt"></i></div><span class="chg up"><i class="fa-solid fa-arrow-up"></i> 8.1%</span></div>
+          <div class="lbl">Orders</div><div class="val">642</div>
+        </div>
+        <div class="stat">
+          <div class="st-top"><div class="ic" style="background:#2f855a"><i class="fa-solid fa-tag"></i></div><span class="chg up"><i class="fa-solid fa-arrow-up"></i> 3.2%</span></div>
+          <div class="lbl">Avg order value</div><div class="val">$76.20</div>
+        </div>
+        <div class="stat">
+          <div class="st-top"><div class="ic" style="background:#b7791f"><i class="fa-solid fa-bullseye"></i></div><span class="chg down"><i class="fa-solid fa-arrow-down"></i> 0.4%</span></div>
+          <div class="lbl">Conversion</div><div class="val">3.8%</div>
+        </div>
+      </div>
+
+      <div class="grid2" style="margin-bottom:18px">
+        <div class="card">
+          <div class="card-hd"><h3>Revenue — last 12 months</h3><span class="badge b-neutral">$512k total</span></div>
+          <div class="card-bd">
+            <div class="barchart">
+              <div class="bar" style="height:44%"><span>J</span></div>
+              <div class="bar" style="height:52%"><span>F</span></div>
+              <div class="bar" style="height:48%"><span>M</span></div>
+              <div class="bar" style="height:63%"><span>A</span></div>
+              <div class="bar" style="height:58%"><span>M</span></div>
+              <div class="bar" style="height:71%"><span>J</span></div>
+              <div class="bar" style="height:66%"><span>J</span></div>
+              <div class="bar" style="height:78%"><span>A</span></div>
+              <div class="bar" style="height:84%"><span>S</span></div>
+              <div class="bar" style="height:74%"><span>O</span></div>
+              <div class="bar" style="height:92%"><span>N</span></div>
+              <div class="bar" style="height:100%"><span>D</span></div>
+            </div>
+          </div>
+        </div>
+        <div class="card">
+          <div class="card-hd"><h3>Sales by channel</h3><span class="cellmuted">30 days</span></div>
+          <div class="card-bd">
+            <div style="margin-bottom:18px">
+              <div style="display:flex;justify-content:space-between;font-size:13.5px;margin-bottom:7px"><span style="font-weight:600">Online store</span><span class="muted">62%</span></div>
+              <div class="progress"><i style="width:62%"></i></div>
+            </div>
+            <div style="margin-bottom:18px">
+              <div style="display:flex;justify-content:space-between;font-size:13.5px;margin-bottom:7px"><span style="font-weight:600">Instagram</span><span class="muted">18%</span></div>
+              <div class="progress"><i style="width:18%"></i></div>
+            </div>
+            <div style="margin-bottom:18px">
+              <div style="display:flex;justify-content:space-between;font-size:13.5px;margin-bottom:7px"><span style="font-weight:600">Facebook</span><span class="muted">12%</span></div>
+              <div class="progress"><i style="width:12%"></i></div>
+            </div>
+            <div>
+              <div style="display:flex;justify-content:space-between;font-size:13.5px;margin-bottom:7px"><span style="font-weight:600">TikTok</span><span class="muted">8%</span></div>
+              <div class="progress"><i style="width:8%"></i></div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="grid2" style="margin-bottom:18px">
+        <div class="card">
+          <div class="card-hd"><h3>Recent orders</h3><a href="admin-orders.html" class="cellmuted" style="color:var(--accent);font-weight:600">View all →</a></div>
+          <table class="tbl">
+            <thead><tr><th>Order</th><th>Customer</th><th>Items</th><th>Total</th><th>Status</th></tr></thead>
+            <tbody>
+              <tr>
+                <td style="font-weight:600">#ELN-20418</td>
+                <td><div class="prod" style="gap:9px"><img class="avat" src="https://ui-avatars.com/api/?name=Sofia+Reyes&background=a8735a&color=fff" alt=""><span>Sofia Reyes</span></div></td>
+                <td>3</td><td style="font-weight:700">$280</td><td><span class="badge b-info">Processing</span></td>
+              </tr>
+              <tr>
+                <td style="font-weight:600">#ELN-20417</td>
+                <td><div class="prod" style="gap:9px"><img class="avat" src="https://ui-avatars.com/api/?name=Liam+Chen&background=a8735a&color=fff" alt=""><span>Liam Chen</span></div></td>
+                <td>1</td><td style="font-weight:700">$92</td><td><span class="badge b-ok">Shipped</span></td>
+              </tr>
+              <tr>
+                <td style="font-weight:600">#ELN-20416</td>
+                <td><div class="prod" style="gap:9px"><img class="avat" src="https://ui-avatars.com/api/?name=Mia+Park&background=a8735a&color=fff" alt=""><span>Mia Park</span></div></td>
+                <td>2</td><td style="font-weight:700">$178</td><td><span class="badge b-warn">Packing</span></td>
+              </tr>
+              <tr>
+                <td style="font-weight:600">#ELN-20415</td>
+                <td><div class="prod" style="gap:9px"><img class="avat" src="https://ui-avatars.com/api/?name=Noah+Ali&background=a8735a&color=fff" alt=""><span>Noah Ali</span></div></td>
+                <td>4</td><td style="font-weight:700">$410</td><td><span class="badge b-ok">Delivered</span></td>
+              </tr>
+              <tr>
+                <td style="font-weight:600">#ELN-20414</td>
+                <td><div class="prod" style="gap:9px"><img class="avat" src="https://ui-avatars.com/api/?name=Ava+Silva&background=a8735a&color=fff" alt=""><span>Ava Silva</span></div></td>
+                <td>1</td><td style="font-weight:700">$58</td><td><span class="badge b-bad">Refund req</span></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <div class="card">
+          <div class="card-hd"><h3>Low stock alerts</h3><span class="badge b-warn">4 items</span></div>
+          <table class="tbl">
+            <tbody>
+              <tr>
+                <td><div class="prod"><img src="images/u5.jpg" alt=""><div><div class="pn">Ribbed Turtleneck</div><div class="sku">Cream · M</div></div></div></td>
+                <td style="text-align:right"><span style="color:var(--warn);font-weight:700">3 left</span></td>
+                <td style="text-align:right;width:80px"><a href="admin-products.html" style="color:var(--accent);font-weight:600">Restock</a></td>
+              </tr>
+              <tr>
+                <td><div class="prod"><img src="images/u9.jpg" alt=""><div><div class="pn">Cashmere Sweater</div><div class="sku">Camel · L</div></div></div></td>
+                <td style="text-align:right"><span style="color:var(--bad);font-weight:700">0 left — Sold out</span></td>
+                <td style="text-align:right"><a href="admin-products.html" style="color:var(--accent);font-weight:600">Restock</a></td>
+              </tr>
+              <tr>
+                <td><div class="prod"><img src="images/u13.jpg" alt=""><div><div class="pn">Oversized Denim Jacket</div><div class="sku">Indigo · S</div></div></div></td>
+                <td style="text-align:right"><span style="color:var(--warn);font-weight:700">2 left</span></td>
+                <td style="text-align:right"><a href="admin-products.html" style="color:var(--accent);font-weight:600">Restock</a></td>
+              </tr>
+              <tr>
+                <td><div class="prod"><img src="images/u1.jpg" alt=""><div><div class="pn">Linen Blend Shirt</div><div class="sku">Sand · XL</div></div></div></td>
+                <td style="text-align:right"><span style="color:var(--warn);font-weight:700">5 left</span></td>
+                <td style="text-align:right"><a href="admin-products.html" style="color:var(--accent);font-weight:600">Restock</a></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="card-hd"><h3>Top products this month</h3><a href="admin-products.html" class="cellmuted" style="color:var(--accent);font-weight:600">Manage catalog →</a></div>
+        <table class="tbl">
+          <thead><tr><th>Product</th><th>Units sold</th><th>Revenue</th><th>Stock</th></tr></thead>
+          <tbody>
+            <tr>
+              <td><div class="prod"><img src="images/u6.jpg" alt=""><div><div class="pn">Tailored Wool Blazer</div><div class="sku">SKU · ELN-BLZ-04</div></div></div></td>
+              <td style="font-weight:600">318</td><td style="font-weight:700">$9,540</td><td><span class="badge b-ok">142 in stock</span></td>
+            </tr>
+            <tr>
+              <td><div class="prod"><img src="images/u12.jpg" alt=""><div><div class="pn">Wide-Leg Trousers</div><div class="sku">SKU · ELN-TRS-11</div></div></div></td>
+              <td style="font-weight:600">276</td><td style="font-weight:700">$7,406</td><td><span class="badge b-ok">208 in stock</span></td>
+            </tr>
+            <tr>
+              <td><div class="prod"><img src="images/u1.jpg" alt=""><div><div class="pn">Linen Blend Shirt</div><div class="sku">SKU · ELN-SHT-02</div></div></div></td>
+              <td style="font-weight:600">254</td><td style="font-weight:700">$5,872</td><td><span class="badge b-warn">Low · 18 left</span></td>
+            </tr>
+            <tr>
+              <td><div class="prod"><img src="images/u7.jpg" alt=""><div><div class="pn">Cotton Poplin Dress</div><div class="sku">SKU · ELN-DRS-07</div></div></div></td>
+              <td style="font-weight:600">231</td><td style="font-weight:700">$5,082</td><td><span class="badge b-ok">96 in stock</span></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+    </div>
+  </div>
+</div>
+</body></html>

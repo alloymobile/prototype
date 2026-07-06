@@ -1,0 +1,131 @@
+<!doctype html><html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ÉLAN — System Workflow (A→Z)</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+<link rel="stylesheet" href="styles.css">
+</head><body>
+
+<div class="demobar"><div class="container">
+  <b>ÉLAN Prototype</b>
+  <a href="index.html">Home</a><a href="shop.html">Shop</a><a href="product.html">Product</a><a href="checkout.html">Checkout</a><a href="account.html">My Account</a>
+  <span class="sep"></span>
+  <a href="admin-dashboard.html">Admin</a><a href="admin-products.html">Products</a><a href="admin-orders.html">Orders</a><a href="admin-customers.html">Customers &amp; Marketing</a>
+  <span class="sep"></span><a href="workflow.html" class="on">Workflow A→Z</a>
+  <small>Static demo · for client review</small>
+</div></div>
+
+<div style="background:var(--ink);color:#f5f0e9;padding:44px 0 40px">
+  <div class="container">
+    <span class="tag" style="color:#e6c3af">The complete system · A → Z</span>
+    <h1 style="color:#fff;font-size:44px;margin:12px 0 12px">How ÉLAN runs, end to end.</h1>
+    <p style="color:#cfc6ba;max-width:720px;font-size:16px">Three connected loops — the <b style="color:#fff">customer</b> buys, the <b style="color:#fff">store</b> fulfils, and <b style="color:#fff">marketing</b> brings them back. Every step below maps to a screen in this prototype. Phase 1 covers all of it; sourcing/purchasing plugs in as Phase 2.</p>
+  </div>
+</div>
+
+<div class="container" style="padding:34px 0 20px">
+
+  <!-- LANE 1 -->
+  <div class="wf-lane">
+    <div class="lane-t"><span class="ic" style="background:var(--accent)"><i class="fa-solid fa-bag-shopping"></i></span> 1 · Customer Journey — buying online <span class="badge b-accent" style="margin-left:8px">Storefront</span></div>
+    <div class="wf-flow">
+      <div class="wf-step"><div class="n">STEP 01</div><div class="st">Discover</div><div class="sd">Browse storefront, collections, search &amp; filter by size/colour/price.</div></div>
+      <div class="wf-arrow"><i class="fa-solid fa-arrow-right"></i></div>
+      <div class="wf-step"><div class="n">STEP 02</div><div class="st">Select</div><div class="sd">Product page — choose size &amp; colour variant, add to bag.</div></div>
+      <div class="wf-arrow"><i class="fa-solid fa-arrow-right"></i></div>
+      <div class="wf-step"><div class="n">STEP 03</div><div class="st">Checkout</div><div class="sd">Delivery address, shipping option, promo code.</div></div>
+      <div class="wf-arrow"><i class="fa-solid fa-arrow-right"></i></div>
+      <div class="wf-step"><div class="n">STEP 04</div><div class="st">Pay</div><div class="sd">Card / PayPal / Cash on delivery — secure payment.</div></div>
+      <div class="wf-arrow"><i class="fa-solid fa-arrow-right"></i></div>
+      <div class="wf-step"><div class="n">STEP 05</div><div class="st">Track</div><div class="sd">Live order status &amp; courier tracking in the account area.</div></div>
+      <div class="wf-arrow"><i class="fa-solid fa-arrow-right"></i></div>
+      <div class="wf-step"><div class="n">STEP 06</div><div class="st">Receive</div><div class="sd">Delivered to the door — packed with the brand experience.</div></div>
+      <div class="wf-arrow"><i class="fa-solid fa-arrow-right"></i></div>
+      <div class="wf-step"><div class="n">STEP 07</div><div class="st">Engage</div><div class="sd">Review, re-order, or request a return / exchange.</div></div>
+    </div>
+  </div>
+
+  <!-- LANE 2 -->
+  <div class="wf-lane">
+    <div class="lane-t"><span class="ic" style="background:#2b6cb0"><i class="fa-solid fa-boxes-packing"></i></span> 2 · Store Operations &amp; Fulfilment — the client’s engine room <span class="badge b-info" style="margin-left:8px">Admin</span></div>
+    <div class="wf-flow">
+      <div class="wf-step"><div class="n">STEP 01</div><div class="st">List product</div><div class="sd">Add product, variants (size × colour), photos, pricing.</div></div>
+      <div class="wf-arrow"><i class="fa-solid fa-arrow-right"></i></div>
+      <div class="wf-step"><div class="n">STEP 02</div><div class="st">Sync inventory</div><div class="sd">Stock tracked per SKU, low-stock &amp; sold-out alerts.</div></div>
+      <div class="wf-arrow"><i class="fa-solid fa-arrow-right"></i></div>
+      <div class="wf-step"><div class="n">STEP 03</div><div class="st">Receive order</div><div class="sd">Order lands in admin; customer auto-notified.</div></div>
+      <div class="wf-arrow"><i class="fa-solid fa-arrow-right"></i></div>
+      <div class="wf-step"><div class="n">STEP 04</div><div class="st">Verify payment</div><div class="sd">Payment captured / COD confirmed before fulfilment.</div></div>
+      <div class="wf-arrow"><i class="fa-solid fa-arrow-right"></i></div>
+      <div class="wf-step"><div class="n">STEP 05</div><div class="st">Pick &amp; pack</div><div class="sd">Packing slip generated; items picked &amp; packed.</div></div>
+      <div class="wf-arrow"><i class="fa-solid fa-arrow-right"></i></div>
+      <div class="wf-step"><div class="n">STEP 06</div><div class="st">Dispatch</div><div class="sd">Shipping label, assign courier, hand over.</div></div>
+      <div class="wf-arrow"><i class="fa-solid fa-arrow-right"></i></div>
+      <div class="wf-step"><div class="n">STEP 07</div><div class="st">In transit</div><div class="sd">Tracking updates pushed to the customer automatically.</div></div>
+      <div class="wf-arrow"><i class="fa-solid fa-arrow-right"></i></div>
+      <div class="wf-step"><div class="n">STEP 08</div><div class="st">Deliver &amp; after-sales</div><div class="sd">Delivered; returns, exchanges &amp; refunds handled.</div></div>
+    </div>
+  </div>
+
+  <!-- LANE 3 -->
+  <div class="wf-lane">
+    <div class="lane-t"><span class="ic" style="background:#2f855a"><i class="fa-solid fa-bullhorn"></i></span> 3 · Growth Loop — bring them back <span class="badge b-ok" style="margin-left:8px">Marketing &amp; CRM</span></div>
+    <div class="wf-flow">
+      <div class="wf-step"><div class="n">STEP 01</div><div class="st">Capture lead</div><div class="sd">Signups, newsletter, social &amp; referrals feed the pipeline.</div></div>
+      <div class="wf-arrow"><i class="fa-solid fa-arrow-right"></i></div>
+      <div class="wf-step"><div class="n">STEP 02</div><div class="st">CRM</div><div class="sd">Profile, order history, segment (VIP / New / At-risk).</div></div>
+      <div class="wf-arrow"><i class="fa-solid fa-arrow-right"></i></div>
+      <div class="wf-step"><div class="n">STEP 03</div><div class="st">Campaign</div><div class="sd">Email &amp; SMS — offers, launches, abandoned-cart recovery.</div></div>
+      <div class="wf-arrow"><i class="fa-solid fa-arrow-right"></i></div>
+      <div class="wf-step"><div class="n">STEP 04</div><div class="st">Social promo</div><div class="sd">Publish products to Instagram, Facebook &amp; TikTok in one click.</div></div>
+      <div class="wf-arrow"><i class="fa-solid fa-arrow-right"></i></div>
+      <div class="wf-step" style="border-color:var(--accent);background:var(--accent-sf)"><div class="n">LOOP ↺</div><div class="st">Repeat purchase</div><div class="sd">Loyalty &amp; re-orders send the customer back to Step 1.</div></div>
+    </div>
+  </div>
+
+  <!-- MODULES -->
+  <div style="margin:44px 0 14px"><span class="tag">Under the hood</span><h2 style="font-size:32px;margin-top:8px">The system modules</h2><p class="muted">Each module is a section of the admin + storefront you just clicked through.</p></div>
+  <div class="grid3" style="gap:16px">
+    <div class="card card-bd"><i class="fa-solid fa-shirt" style="color:var(--accent);font-size:20px"></i><h3 style="font-family:var(--sans);font-size:15px;margin:8px 0 4px">Catalog &amp; Merchandising</h3><p class="muted" style="font-size:13px">Products, variants, collections, pricing, photos.</p></div>
+    <div class="card card-bd"><i class="fa-solid fa-boxes-stacked" style="color:var(--accent);font-size:20px"></i><h3 style="font-family:var(--sans);font-size:15px;margin:8px 0 4px">Inventory</h3><p class="muted" style="font-size:13px">Per-SKU stock, low-stock alerts, adjustments.</p></div>
+    <div class="card card-bd"><i class="fa-solid fa-store" style="color:var(--accent);font-size:20px"></i><h3 style="font-family:var(--sans);font-size:15px;margin:8px 0 4px">Storefront</h3><p class="muted" style="font-size:13px">Browse, search, filter, product pages, wishlist.</p></div>
+    <div class="card card-bd"><i class="fa-solid fa-credit-card" style="color:var(--accent);font-size:20px"></i><h3 style="font-family:var(--sans);font-size:15px;margin:8px 0 4px">Cart, Checkout &amp; Payments</h3><p class="muted" style="font-size:13px">Cart, discounts, tax, multiple payment methods.</p></div>
+    <div class="card card-bd"><i class="fa-solid fa-receipt" style="color:var(--accent);font-size:20px"></i><h3 style="font-family:var(--sans);font-size:15px;margin:8px 0 4px">Orders</h3><p class="muted" style="font-size:13px">Full order lifecycle, statuses, invoices, notifications.</p></div>
+    <div class="card card-bd"><i class="fa-solid fa-truck-fast" style="color:var(--accent);font-size:20px"></i><h3 style="font-family:var(--sans);font-size:15px;margin:8px 0 4px">Fulfilment &amp; Shipping</h3><p class="muted" style="font-size:13px">Pick, pack, label, courier, tracking.</p></div>
+    <div class="card card-bd"><i class="fa-solid fa-rotate-left" style="color:var(--accent);font-size:20px"></i><h3 style="font-family:var(--sans);font-size:15px;margin:8px 0 4px">Returns &amp; Exchanges</h3><p class="muted" style="font-size:13px">Requests, reasons, refunds, restocking.</p></div>
+    <div class="card card-bd"><i class="fa-solid fa-users" style="color:var(--accent);font-size:20px"></i><h3 style="font-family:var(--sans);font-size:15px;margin:8px 0 4px">CRM &amp; Leads</h3><p class="muted" style="font-size:13px">Customer profiles, segments, lead pipeline.</p></div>
+    <div class="card card-bd"><i class="fa-solid fa-bullhorn" style="color:var(--accent);font-size:20px"></i><h3 style="font-family:var(--sans);font-size:15px;margin:8px 0 4px">Marketing &amp; Social</h3><p class="muted" style="font-size:13px">Email/SMS campaigns + one-click social publishing.</p></div>
+    <div class="card card-bd"><i class="fa-solid fa-chart-line" style="color:var(--accent);font-size:20px"></i><h3 style="font-family:var(--sans);font-size:15px;margin:8px 0 4px">Analytics &amp; Reports</h3><p class="muted" style="font-size:13px">Sales, best-sellers, inventory value, customer metrics.</p></div>
+  </div>
+
+  <!-- ROADMAP -->
+  <div style="margin:48px 0 14px"><span class="tag">Built to scale</span><h2 style="font-size:32px;margin-top:8px">Phased roadmap</h2></div>
+  <div class="grid3" style="gap:18px;margin-bottom:60px">
+    <div class="card" style="border-top:4px solid var(--accent)"><div class="card-bd">
+      <span class="badge b-accent">Phase 1 · Now</span>
+      <h3 style="font-family:var(--sans);font-size:18px;margin:12px 0 8px">Sell, manage &amp; fulfil</h3>
+      <p class="muted" style="font-size:13.5px;margin-bottom:10px">The complete e-commerce + operations system in this prototype.</p>
+      <div style="font-size:13.5px;line-height:2"><div>✓ Storefront &amp; catalog (variants)</div><div>✓ Inventory management</div><div>✓ Cart, checkout &amp; payments</div><div>✓ Orders &amp; fulfilment</div><div>✓ Returns &amp; exchanges</div><div>✓ CRM, leads &amp; marketing</div><div>✓ Social publishing</div><div>✓ Admin dashboard &amp; reports</div></div>
+    </div></div>
+    <div class="card" style="border-top:4px solid #2b6cb0"><div class="card-bd">
+      <span class="badge b-info">Phase 2 · Next</span>
+      <h3 style="font-family:var(--sans);font-size:18px;margin:12px 0 8px">Procurement &amp; sourcing</h3>
+      <p class="muted" style="font-size:13.5px;margin-bottom:10px">"Buying clothes" — architected to plug into the same inventory.</p>
+      <div style="font-size:13.5px;line-height:2"><div>○ Supplier management</div><div>○ Purchase orders</div><div>○ Incoming stock &amp; receiving</div><div>○ Cost / landed-price tracking</div><div>○ Reorder suggestions</div></div>
+    </div></div>
+    <div class="card" style="border-top:4px solid #2f855a"><div class="card-bd">
+      <span class="badge b-ok">Future · Scale</span>
+      <h3 style="font-family:var(--sans);font-size:18px;margin:12px 0 8px">Grow the channels</h3>
+      <div style="font-size:13.5px;line-height:2"><div>○ Marketplaces (Amazon, etc.)</div><div>○ Physical store / POS sync</div><div>○ Mobile app</div><div>○ AI size &amp; fit + recommendations</div><div>○ Loyalty &amp; subscriptions</div><div>○ Multi-warehouse / 3PL</div><div>○ International &amp; wholesale</div></div>
+    </div></div>
+  </div>
+
+  <div class="card" style="background:var(--ink);color:#f5f0e9;margin-bottom:60px"><div class="card-bd" style="display:flex;align-items:center;gap:20px;flex-wrap:wrap;padding:26px">
+    <div style="flex:1;min-width:240px"><div class="serif" style="font-size:24px;color:#fff">Like what you see?</div><p style="color:#cfc6ba;margin-top:4px">This is a visual prototype. On approval, we build the real, fully-custom platform.</p></div>
+    <a href="index.html" class="btn btn-a btn-lg">Tour the storefront</a>
+    <a href="admin-dashboard.html" class="btn btn-o btn-lg" style="color:#fff;border-color:#5a534b">Open the admin</a>
+  </div></div>
+
+</div>
+</body></html>

@@ -1,0 +1,133 @@
+<!doctype html><html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ÉLAN — Admin · Customers & Marketing</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+<link rel="stylesheet" href="styles.css">
+</head><body>
+
+<div class="demobar"><div class="container">
+  <b>ÉLAN Prototype</b>
+  <a href="index.html">Home</a><a href="shop.html">Shop</a><a href="product.html">Product</a><a href="checkout.html">Checkout</a><a href="account.html">My Account</a>
+  <span class="sep"></span>
+  <a href="admin-dashboard.html">Admin</a><a href="admin-products.html">Products</a><a href="admin-orders.html">Orders</a><a href="admin-customers.html" class="on">Customers &amp; Marketing</a>
+  <span class="sep"></span><a href="workflow.html">Workflow A→Z</a>
+  <small>Static demo · for client review</small>
+</div></div>
+<div class="admin">
+  <aside class="side">
+    <div class="lg">ÉL<span>A</span>N</div><span class="badge-admin">ADMIN CONSOLE</span>
+    <div class="grp">Overview</div><a href="admin-dashboard.html"><i class="fa-solid fa-chart-line"></i> Dashboard</a>
+    <div class="grp">Catalog</div><a href="admin-products.html"><i class="fa-solid fa-shirt"></i> Products</a><a href="admin-products.html"><i class="fa-solid fa-boxes-stacked"></i> Inventory</a>
+    <div class="grp">Sell</div><a href="admin-orders.html"><i class="fa-solid fa-receipt"></i> Orders</a><a href="admin-orders.html"><i class="fa-solid fa-truck-fast"></i> Fulfillment</a>
+    <div class="grp">Grow</div><a href="admin-customers.html" class="on"><i class="fa-solid fa-users"></i> Customers (CRM)</a><a href="admin-customers.html"><i class="fa-solid fa-bullhorn"></i> Marketing &amp; Social</a>
+    <div class="grp">System</div><a href="#"><i class="fa-solid fa-gear"></i> Settings</a>
+  </aside>
+  <div class="main">
+    <div class="topbar"><h1>Customers &amp; Marketing</h1>
+      <div class="search"><i class="fa-solid fa-magnifying-glass"></i><input placeholder="Search customers, leads…"></div>
+      <div class="tr"><i class="fa-regular fa-bell"></i><div class="who"><img src="https://ui-avatars.com/api/?name=Tapas+M&background=a8735a&color=fff" alt=""><div style="font-size:13px;line-height:1.2"><b>Tapas M.</b><br><span class="cellmuted">Owner</span></div></div></div>
+    </div>
+    <div class="content">
+
+      <div class="stats">
+        <div class="stat"><div class="st-top"><div class="ic" style="background:var(--accent)"><i class="fa-solid fa-users"></i></div><span class="badge b-ok">+6.2%</span></div><div class="lbl">Customers</div><div class="val">4,180</div><div class="chg up">+248 this month</div></div>
+        <div class="stat"><div class="st-top"><div class="ic" style="background:var(--info)"><i class="fa-solid fa-user-plus"></i></div><span class="badge b-info">Live</span></div><div class="lbl">New leads</div><div class="val">62</div><div class="chg up">+14 this week</div></div>
+        <div class="stat"><div class="st-top"><div class="ic" style="background:var(--ok)"><i class="fa-solid fa-repeat"></i></div><span class="badge b-ok">+2.1%</span></div><div class="lbl">Repeat rate</div><div class="val">34%</div><div class="chg up">vs 31.9% last qtr</div></div>
+        <div class="stat"><div class="st-top"><div class="ic" style="background:var(--warn)"><i class="fa-solid fa-envelope"></i></div><span class="badge b-neutral">Opt-in</span></div><div class="lbl">Email subscribers</div><div class="val">3,540</div><div class="chg up">+186 this month</div></div>
+      </div>
+
+      <div class="card" style="margin-bottom:18px">
+        <div class="card-hd"><h3>Customers (CRM)</h3><a href="#" class="btn btn-o btn-sm"><i class="fa-solid fa-download"></i> Export</a></div>
+        <div class="card-bd" style="padding-bottom:0">
+          <div class="chips" style="margin-bottom:16px">
+            <span class="chip" style="background:var(--ink);color:#fff">All</span>
+            <span class="chip">VIP</span>
+            <span class="chip">Repeat</span>
+            <span class="chip">New</span>
+            <span class="chip">At-risk</span>
+          </div>
+        </div>
+        <table class="tbl">
+          <thead><tr><th>Customer</th><th>Orders</th><th>Lifetime value</th><th>Last order</th><th>Segment</th></tr></thead>
+          <tbody>
+            <tr><td><div class="prod"><img class="avat" src="https://ui-avatars.com/api/?name=Sofia+Reyes&background=a8735a&color=fff" alt=""><div><div class="pn">Sofia Reyes</div><div class="sku">sofia.reyes@gmail.com</div></div></div></td><td>12</td><td><b>$1,940</b></td><td>Mar 3</td><td><span class="badge b-accent">VIP</span></td></tr>
+            <tr><td><div class="prod"><img class="avat" src="https://ui-avatars.com/api/?name=Liam+Chen&background=a8735a&color=fff" alt=""><div><div class="pn">Liam Chen</div><div class="sku">liam.chen@outlook.com</div></div></div></td><td>4</td><td><b>$410</b></td><td>Mar 3</td><td><span class="badge b-neutral">Regular</span></td></tr>
+            <tr><td><div class="prod"><img class="avat" src="https://ui-avatars.com/api/?name=Mia+Park&background=a8735a&color=fff" alt=""><div><div class="pn">Mia Park</div><div class="sku">mia.park@gmail.com</div></div></div></td><td>2</td><td><b>$178</b></td><td>Mar 3</td><td><span class="badge b-info">New</span></td></tr>
+            <tr><td><div class="prod"><img class="avat" src="https://ui-avatars.com/api/?name=Noah+Ali&background=a8735a&color=fff" alt=""><div><div class="pn">Noah Ali</div><div class="sku">noah.ali@proton.me</div></div></div></td><td>9</td><td><b>$1,220</b></td><td>Mar 2</td><td><span class="badge b-accent">VIP</span></td></tr>
+            <tr><td><div class="prod"><img class="avat" src="https://ui-avatars.com/api/?name=Ava+Silva&background=a8735a&color=fff" alt=""><div><div class="pn">Ava Silva</div><div class="sku">ava.silva@gmail.com</div></div></div></td><td>1</td><td><b>$58</b></td><td>Mar 2</td><td><span class="badge b-info">New</span></td></tr>
+            <tr><td><div class="prod"><img class="avat" src="https://ui-avatars.com/api/?name=Ivy+Wong&background=a8735a&color=fff" alt=""><div><div class="pn">Ivy Wong</div><div class="sku">ivy.wong@icloud.com</div></div></div></td><td>6</td><td><b>$760</b></td><td>Mar 1</td><td><span class="badge b-neutral">Regular</span></td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="grid2" style="margin-bottom:18px">
+        <div class="card">
+          <div class="card-hd"><h3>Lead pipeline</h3><a href="#" class="btn btn-o btn-sm"><i class="fa-solid fa-plus"></i> Add lead</a></div>
+          <div class="card-bd">
+            <div style="display:flex;gap:14px;align-items:flex-start">
+              <div style="flex:1;min-width:0">
+                <div style="font-size:12px;font-weight:700;letter-spacing:.04em;color:var(--muted);text-transform:uppercase;margin-bottom:10px">New (24)</div>
+                <div style="border:1px solid var(--line2);border-radius:10px;padding:11px;margin-bottom:10px;background:#fff"><div style="font-weight:600;font-size:13.5px">Emma Frost</div><div class="cellmuted"><i class="fa-brands fa-instagram"></i> Instagram</div><div style="font-size:12px;color:var(--accent-dk);font-weight:700;margin-top:4px">~$180</div></div>
+                <div style="border:1px solid var(--line2);border-radius:10px;padding:11px;margin-bottom:10px;background:#fff"><div style="font-weight:600;font-size:13.5px">Marco Diaz</div><div class="cellmuted"><i class="fa-solid fa-globe"></i> Website</div><div style="font-size:12px;color:var(--accent-dk);font-weight:700;margin-top:4px">~$240</div></div>
+                <div style="border:1px solid var(--line2);border-radius:10px;padding:11px;background:#fff"><div style="font-weight:600;font-size:13.5px">Zoe Bennett</div><div class="cellmuted"><i class="fa-solid fa-user-group"></i> Referral</div><div style="font-size:12px;color:var(--accent-dk);font-weight:700;margin-top:4px">~$95</div></div>
+              </div>
+              <div style="flex:1;min-width:0">
+                <div style="font-size:12px;font-weight:700;letter-spacing:.04em;color:var(--muted);text-transform:uppercase;margin-bottom:10px">Contacted (19)</div>
+                <div style="border:1px solid var(--line2);border-radius:10px;padding:11px;margin-bottom:10px;background:#fff"><div style="font-weight:600;font-size:13.5px">Priya Nair</div><div class="cellmuted"><i class="fa-brands fa-instagram"></i> Instagram</div><div style="font-size:12px;color:var(--accent-dk);font-weight:700;margin-top:4px">~$320</div></div>
+                <div style="border:1px solid var(--line2);border-radius:10px;padding:11px;background:#fff"><div style="font-weight:600;font-size:13.5px">Tom Hale</div><div class="cellmuted"><i class="fa-solid fa-globe"></i> Website</div><div style="font-size:12px;color:var(--accent-dk);font-weight:700;margin-top:4px">~$140</div></div>
+              </div>
+              <div style="flex:1;min-width:0">
+                <div style="font-size:12px;font-weight:700;letter-spacing:.04em;color:var(--muted);text-transform:uppercase;margin-bottom:10px">Converted (19)</div>
+                <div style="border:1px solid var(--line2);border-radius:10px;padding:11px;margin-bottom:10px;background:#fff"><div style="font-weight:600;font-size:13.5px">Clara Voss</div><div class="cellmuted"><i class="fa-solid fa-user-group"></i> Referral</div><div style="font-size:12px;color:var(--ok);font-weight:700;margin-top:4px">$210 ✓</div></div>
+                <div style="border:1px solid var(--line2);border-radius:10px;padding:11px;background:#fff"><div style="font-weight:600;font-size:13.5px">Ben Ortiz</div><div class="cellmuted"><i class="fa-brands fa-instagram"></i> Instagram</div><div style="font-size:12px;color:var(--ok);font-weight:700;margin-top:4px">$385 ✓</div></div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="card">
+          <div class="card-hd"><h3>Email &amp; SMS campaigns</h3><a href="#" class="btn btn-o btn-sm"><i class="fa-solid fa-plus"></i> New</a></div>
+          <table class="tbl">
+            <thead><tr><th>Campaign</th><th>Channel</th><th>Sent</th><th>Open</th><th>Revenue</th></tr></thead>
+            <tbody>
+              <tr><td><b>Autumn Launch</b></td><td><span class="badge b-info">Email</span></td><td>3,540</td><td>42%</td><td><b>$8,200</b></td></tr>
+              <tr><td><b>Abandoned Cart</b></td><td><span class="badge b-accent">Email+SMS</span></td><td>210</td><td>61%</td><td><b>$2,140</b></td></tr>
+              <tr><td><b>Flash Sale</b></td><td><span class="badge b-neutral">SMS</span></td><td>1,900</td><td><span class="cellmuted">—</span></td><td><b>$3,900</b></td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="card-hd"><h3>Social media promotion</h3><span class="cellmuted"><i class="fa-solid fa-share-nodes"></i> Publish a product to your channels</span></div>
+        <div class="card-bd">
+          <div style="display:flex;gap:16px;align-items:flex-start;margin-bottom:20px">
+            <img src="images/u6.jpg" alt="" style="width:88px;height:110px;border-radius:10px;object-fit:cover;flex:0 0 88px;background:var(--sand)">
+            <div style="flex:1;min-width:0">
+              <div class="field" style="margin-bottom:12px">
+                <textarea rows="3" style="resize:vertical">New in: the Tailored Wool Blazer — timeless tailoring, now in two shades. Shop now → elan.store</textarea>
+              </div>
+              <div style="display:flex;flex-wrap:wrap;gap:9px;align-items:center">
+                <button class="btn btn-sm" style="background:#e1306c;color:#fff"><i class="fa-brands fa-instagram"></i> Instagram</button>
+                <button class="btn btn-sm" style="background:#1877f2;color:#fff"><i class="fa-brands fa-facebook"></i> Facebook</button>
+                <button class="btn btn-sm" style="background:#0a66c2;color:#fff"><i class="fa-brands fa-linkedin"></i> LinkedIn</button>
+                <button class="btn btn-o btn-sm"><i class="fa-brands fa-tiktok"></i> TikTok</button>
+                <button class="btn btn-a btn-sm" style="margin-left:auto"><i class="fa-solid fa-paper-plane"></i> Post now</button>
+              </div>
+            </div>
+          </div>
+          <div style="border-top:1px solid var(--line);padding-top:16px">
+            <div style="font-size:12px;font-weight:700;letter-spacing:.04em;color:var(--muted);text-transform:uppercase;margin-bottom:12px">Recent posts</div>
+            <div style="display:flex;align-items:center;gap:12px;padding:10px 0;border-bottom:1px solid var(--line)"><span style="width:34px;height:34px;border-radius:9px;background:#e1306c;color:#fff;display:flex;align-items:center;justify-content:center;flex:0 0 34px"><i class="fa-brands fa-instagram"></i></span><div style="flex:1;min-width:0"><div style="font-weight:600;font-size:14px">Cashmere Sweater</div><div class="cellmuted">Posted 2h ago</div></div><span class="badge b-ok">Published</span></div>
+            <div style="display:flex;align-items:center;gap:12px;padding:10px 0;border-bottom:1px solid var(--line)"><span style="width:34px;height:34px;border-radius:9px;background:#1877f2;color:#fff;display:flex;align-items:center;justify-content:center;flex:0 0 34px"><i class="fa-brands fa-facebook"></i></span><div style="flex:1;min-width:0"><div style="font-weight:600;font-size:14px">Cashmere Sweater</div><div class="cellmuted">Posted 2h ago</div></div><span class="badge b-ok">Published</span></div>
+            <div style="display:flex;align-items:center;gap:12px;padding:10px 0"><span style="width:34px;height:34px;border-radius:9px;background:#111;color:#fff;display:flex;align-items:center;justify-content:center;flex:0 0 34px"><i class="fa-brands fa-tiktok"></i></span><div style="flex:1;min-width:0"><div style="font-weight:600;font-size:14px">Cashmere Sweater</div><div class="cellmuted">Posted 2h ago</div></div><span class="badge b-warn">Draft</span></div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</div>
+
+</body></html>

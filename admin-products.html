@@ -1,0 +1,191 @@
+<!doctype html><html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ÉLAN — Admin · Products</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+<link rel="stylesheet" href="styles.css">
+</head><body>
+
+<div class="demobar"><div class="container">
+  <b>ÉLAN Prototype</b>
+  <a href="index.html">Home</a><a href="shop.html">Shop</a><a href="product.html">Product</a><a href="checkout.html">Checkout</a><a href="account.html">My Account</a>
+  <span class="sep"></span>
+  <a href="admin-dashboard.html">Admin</a><a href="admin-products.html" class="on">Products</a><a href="admin-orders.html">Orders</a><a href="admin-customers.html">Customers &amp; Marketing</a>
+  <span class="sep"></span><a href="workflow.html">Workflow A→Z</a>
+  <small>Static demo · for client review</small>
+</div></div>
+<div class="admin">
+  <aside class="side">
+    <div class="lg">ÉL<span>A</span>N</div><span class="badge-admin">ADMIN CONSOLE</span>
+    <div class="grp">Overview</div><a href="admin-dashboard.html"><i class="fa-solid fa-chart-line"></i> Dashboard</a>
+    <div class="grp">Catalog</div><a href="admin-products.html" class="on"><i class="fa-solid fa-shirt"></i> Products</a><a href="admin-products.html"><i class="fa-solid fa-boxes-stacked"></i> Inventory</a>
+    <div class="grp">Sell</div><a href="admin-orders.html"><i class="fa-solid fa-receipt"></i> Orders</a><a href="admin-orders.html"><i class="fa-solid fa-truck-fast"></i> Fulfillment</a>
+    <div class="grp">Grow</div><a href="admin-customers.html"><i class="fa-solid fa-users"></i> Customers (CRM)</a><a href="admin-customers.html"><i class="fa-solid fa-bullhorn"></i> Marketing &amp; Social</a>
+    <div class="grp">System</div><a href="#"><i class="fa-solid fa-gear"></i> Settings</a>
+  </aside>
+  <div class="main">
+    <div class="topbar"><h1>Products &amp; Inventory</h1>
+      <div class="search"><i class="fa-solid fa-magnifying-glass"></i><input placeholder="Search products, SKU…"></div>
+      <div class="tr"><i class="fa-regular fa-bell"></i><div class="who"><img src="https://ui-avatars.com/api/?name=Tapas+M&background=a8735a&color=fff" alt=""><div style="font-size:13px;line-height:1.2"><b>Tapas M.</b><br><span class="cellmuted">Owner</span></div></div></div>
+    </div>
+    <div class="content">
+
+      <!-- header row: filter tabs + actions -->
+      <div style="display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin-bottom:20px">
+        <div class="chips">
+          <span class="chip" style="background:var(--ink);color:#fff">All <b style="margin-left:2px">214</b></span>
+          <span class="chip">Active <b style="margin-left:2px">198</b></span>
+          <span class="chip">Draft <b style="margin-left:2px">9</b></span>
+          <span class="chip" style="background:var(--bad-bg);color:var(--bad)">Out of stock <b style="margin-left:2px">7</b></span>
+        </div>
+        <div style="margin-left:auto;display:flex;gap:10px">
+          <a href="#" class="btn btn-o btn-sm"><i class="fa-solid fa-file-export"></i> Export</a>
+          <a href="#" class="btn btn-a btn-sm"><i class="fa-solid fa-plus"></i> Add product</a>
+        </div>
+      </div>
+
+      <!-- compact stat cards -->
+      <div class="stats">
+        <div class="stat"><div class="st-top"><div class="ic" style="background:var(--accent)"><i class="fa-solid fa-shirt"></i></div></div>
+          <div class="lbl">Total SKUs</div><div class="val">214</div><div class="chg up"><i class="fa-solid fa-arrow-up"></i> 6 new this week</div></div>
+        <div class="stat"><div class="st-top"><div class="ic" style="background:#2f855a"><i class="fa-solid fa-sack-dollar"></i></div></div>
+          <div class="lbl">Inventory value</div><div class="val">$86,400</div><div class="chg up"><i class="fa-solid fa-arrow-up"></i> 3.1% vs last mo.</div></div>
+        <div class="stat"><div class="st-top"><div class="ic" style="background:#b7791f"><i class="fa-solid fa-triangle-exclamation"></i></div></div>
+          <div class="lbl">Low stock</div><div class="val">12</div><div class="chg down">Needs reorder soon</div></div>
+        <div class="stat"><div class="st-top"><div class="ic" style="background:#c0392b"><i class="fa-solid fa-ban"></i></div></div>
+          <div class="lbl">Out of stock</div><div class="val">7</div><div class="chg down">Lost sales risk</div></div>
+      </div>
+
+      <!-- all products table -->
+      <div class="card" style="margin-bottom:22px">
+        <div class="card-hd"><h3>All products</h3>
+          <div style="display:flex;gap:10px;align-items:center">
+            <span class="cellmuted">Showing 8 of 214</span>
+            <a href="#" class="btn btn-o btn-sm"><i class="fa-solid fa-sliders"></i> Filter</a>
+          </div>
+        </div>
+        <table class="tbl">
+          <thead><tr>
+            <th style="width:30%">Product</th><th>Category</th><th>Variants</th><th>Stock</th><th>Price</th><th>Status</th><th style="text-align:right">Actions</th>
+          </tr></thead>
+          <tbody>
+            <tr>
+              <td><div class="prod"><img src="images/u1.jpg" alt=""><div><div class="pn">Linen Blend Shirt</div><div class="sku">ELN-SH-014</div></div></div></td>
+              <td>Shirts</td>
+              <td class="cellmuted">3 colours × 5 sizes</td>
+              <td><div style="font-weight:600;margin-bottom:5px">128</div><div class="progress" style="width:74px"><i style="width:82%"></i></div></td>
+              <td style="font-weight:600">$68</td>
+              <td><span class="badge b-ok"><i class="fa-solid fa-circle" style="font-size:6px"></i> Active</span></td>
+              <td style="text-align:right;color:var(--muted)"><a href="#" style="margin-right:12px"><i class="fa-solid fa-pen"></i></a><a href="#"><i class="fa-solid fa-ellipsis"></i></a></td>
+            </tr>
+            <tr>
+              <td><div class="prod"><img src="images/u9.jpg" alt=""><div><div class="pn">Cashmere Sweater</div><div class="sku">ELN-KN-021</div></div></div></td>
+              <td>Knitwear</td>
+              <td class="cellmuted">2 colours × 5 sizes</td>
+              <td><div style="font-weight:600;margin-bottom:5px;color:var(--warn)">6 <span class="badge b-warn" style="margin-left:2px">Low</span></div><div class="progress" style="width:74px"><i style="width:8%;background:var(--warn)"></i></div></td>
+              <td style="font-weight:600">$145</td>
+              <td><span class="badge b-ok"><i class="fa-solid fa-circle" style="font-size:6px"></i> Active</span></td>
+              <td style="text-align:right;color:var(--muted)"><a href="#" style="margin-right:12px"><i class="fa-solid fa-pen"></i></a><a href="#"><i class="fa-solid fa-ellipsis"></i></a></td>
+            </tr>
+            <tr>
+              <td><div class="prod"><img src="images/u12.jpg" alt=""><div><div class="pn">Wide-Leg Trousers</div><div class="sku">ELN-TR-008</div></div></div></td>
+              <td>Trousers</td>
+              <td class="cellmuted">2 colours × 6 sizes</td>
+              <td><div style="font-weight:600;margin-bottom:5px">74</div><div class="progress" style="width:74px"><i style="width:58%"></i></div></td>
+              <td style="font-weight:600">$92</td>
+              <td><span class="badge b-ok"><i class="fa-solid fa-circle" style="font-size:6px"></i> Active</span></td>
+              <td style="text-align:right;color:var(--muted)"><a href="#" style="margin-right:12px"><i class="fa-solid fa-pen"></i></a><a href="#"><i class="fa-solid fa-ellipsis"></i></a></td>
+            </tr>
+            <tr>
+              <td><div class="prod"><img src="images/u6.jpg" alt=""><div><div class="pn">Tailored Wool Blazer</div><div class="sku">ELN-OW-003</div></div></div></td>
+              <td>Outerwear</td>
+              <td class="cellmuted">2 colours × 5 sizes</td>
+              <td><div style="font-weight:600;margin-bottom:5px">41</div><div class="progress" style="width:74px"><i style="width:44%"></i></div></td>
+              <td style="font-weight:600">$220</td>
+              <td><span class="badge b-ok"><i class="fa-solid fa-circle" style="font-size:6px"></i> Active</span></td>
+              <td style="text-align:right;color:var(--muted)"><a href="#" style="margin-right:12px"><i class="fa-solid fa-pen"></i></a><a href="#"><i class="fa-solid fa-ellipsis"></i></a></td>
+            </tr>
+            <tr>
+              <td><div class="prod"><img src="images/u13.jpg" alt=""><div><div class="pn">Oversized Denim Jacket</div><div class="sku">ELN-OW-011</div></div></div></td>
+              <td>Outerwear</td>
+              <td class="cellmuted">1 colour × 5 sizes</td>
+              <td><div style="font-weight:600;margin-bottom:5px;color:var(--bad)">0</div><span class="badge b-bad">Sold out</span></td>
+              <td style="font-weight:600">$128</td>
+              <td><span class="badge b-ok"><i class="fa-solid fa-circle" style="font-size:6px"></i> Active</span></td>
+              <td style="text-align:right;color:var(--muted)"><a href="#" style="margin-right:12px"><i class="fa-solid fa-pen"></i></a><a href="#"><i class="fa-solid fa-ellipsis"></i></a></td>
+            </tr>
+            <tr>
+              <td><div class="prod"><img src="images/u8.jpg" alt=""><div><div class="pn">Silk Slip Skirt</div><div class="sku">ELN-SK-006</div></div></div></td>
+              <td>Skirts</td>
+              <td class="cellmuted">2 colours × 5 sizes</td>
+              <td><div style="font-weight:600;margin-bottom:5px">33</div><div class="progress" style="width:74px"><i style="width:36%"></i></div></td>
+              <td style="font-weight:600">$88</td>
+              <td><span class="badge b-ok"><i class="fa-solid fa-circle" style="font-size:6px"></i> Active</span></td>
+              <td style="text-align:right;color:var(--muted)"><a href="#" style="margin-right:12px"><i class="fa-solid fa-pen"></i></a><a href="#"><i class="fa-solid fa-ellipsis"></i></a></td>
+            </tr>
+            <tr>
+              <td><div class="prod"><img src="images/u5.jpg" alt=""><div><div class="pn">Ribbed Turtleneck</div><div class="sku">ELN-KN-009</div></div></div></td>
+              <td>Knitwear</td>
+              <td class="cellmuted">3 colours × 5 sizes</td>
+              <td><div style="font-weight:600;margin-bottom:5px">210</div><div class="progress" style="width:74px"><i style="width:96%"></i></div></td>
+              <td style="font-weight:600">$58</td>
+              <td><span class="badge b-ok"><i class="fa-solid fa-circle" style="font-size:6px"></i> Active</span></td>
+              <td style="text-align:right;color:var(--muted)"><a href="#" style="margin-right:12px"><i class="fa-solid fa-pen"></i></a><a href="#"><i class="fa-solid fa-ellipsis"></i></a></td>
+            </tr>
+            <tr>
+              <td><div class="prod"><img src="images/u4.jpg" alt=""><div><div class="pn">Belted Trench Coat</div><div class="sku">ELN-OW-015</div></div></div></td>
+              <td>Outerwear</td>
+              <td class="cellmuted">—</td>
+              <td class="cellmuted">—</td>
+              <td style="font-weight:600">$245</td>
+              <td><span class="badge b-neutral">Draft</span></td>
+              <td style="text-align:right;color:var(--muted)"><a href="#" style="margin-right:12px"><i class="fa-solid fa-pen"></i></a><a href="#"><i class="fa-solid fa-ellipsis"></i></a></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <!-- variant stock matrix -->
+      <div class="card">
+        <div class="card-hd"><h3>Variant stock — Linen Blend Shirt</h3>
+          <span class="cellmuted">SKU ELN-SH-014 · 15 variants</span>
+        </div>
+        <div class="card-bd">
+          <p class="cellmuted" style="margin-bottom:16px">This is how each size / colour is tracked — every combination has its own stock count and can be reordered independently.</p>
+          <div style="overflow-x:auto">
+          <table class="tbl" style="min-width:520px">
+            <thead><tr>
+              <th style="width:120px">Colour</th><th class="center">XS</th><th class="center">S</th><th class="center">M</th><th class="center">L</th><th class="center">XL</th><th style="text-align:right">Total</th>
+            </tr></thead>
+            <tbody>
+              <tr>
+                <td><span style="display:inline-flex;align-items:center;gap:9px"><span class="sw" style="background:#e8e2d5;width:18px;height:18px"></span> Sand</span></td>
+                <td class="center">8</td><td class="center">14</td><td class="center">17</td><td class="center">12</td><td class="center">6</td>
+                <td style="text-align:right;font-weight:600">57</td>
+              </tr>
+              <tr>
+                <td><span style="display:inline-flex;align-items:center;gap:9px"><span class="sw" style="background:#1c1917;width:18px;height:18px"></span> Black</span></td>
+                <td class="center" style="color:var(--bad);font-weight:600">2</td><td class="center">9</td><td class="center">13</td><td class="center">11</td><td class="center" style="color:var(--warn);font-weight:600">3</td>
+                <td style="text-align:right;font-weight:600">38</td>
+              </tr>
+              <tr>
+                <td><span style="display:inline-flex;align-items:center;gap:9px"><span class="sw" style="background:#a8735a;width:18px;height:18px"></span> Camel</span></td>
+                <td class="center">5</td><td class="center">10</td><td class="center">8</td><td class="center" style="color:var(--warn);font-weight:600">4</td><td class="center" style="color:var(--bad);font-weight:600">1</td>
+                <td style="text-align:right;font-weight:600">33</td>
+              </tr>
+            </tbody>
+          </table>
+          </div>
+          <div style="display:flex;gap:18px;flex-wrap:wrap;margin-top:16px;font-size:12.5px;color:var(--muted)">
+            <span><span class="sw" style="background:var(--bad);width:11px;height:11px;display:inline-block;vertical-align:middle"></span> Critically low (≤2)</span>
+            <span><span class="sw" style="background:var(--warn);width:11px;height:11px;display:inline-block;vertical-align:middle"></span> Low (≤4)</span>
+            <span style="margin-left:auto"><a href="#" class="btn btn-o btn-sm"><i class="fa-solid fa-rotate"></i> Reorder low variants</a></span>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</div>
+</body></html>

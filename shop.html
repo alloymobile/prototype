@@ -1,0 +1,75 @@
+<!doctype html><html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ÉLAN — Shop</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+<link rel="stylesheet" href="styles.css">
+</head><body>
+
+<div class="demobar"><div class="container">
+  <b>ÉLAN Prototype</b>
+  <a href="index.html">Home</a><a href="shop.html" class="on">Shop</a><a href="product.html">Product</a><a href="checkout.html">Checkout</a><a href="account.html">My Account</a>
+  <span class="sep"></span>
+  <a href="admin-dashboard.html">Admin</a><a href="admin-products.html">Products</a><a href="admin-orders.html">Orders</a><a href="admin-customers.html">Customers &amp; Marketing</a>
+  <span class="sep"></span><a href="workflow.html">Workflow A→Z</a>
+  <small>Static demo · for client review</small>
+</div></div>
+
+<header class="snav"><div class="container">
+  <a href="index.html" class="brand">ÉL<span>A</span>N</a>
+  <nav><a href="index.html">Home</a><a href="shop.html" class="on">Shop</a><a href="shop.html">Women</a><a href="shop.html">Men</a><a href="#">About</a></nav>
+  <div class="icons"><a href="#"><i class="fa-solid fa-magnifying-glass"></i></a><a href="account.html"><i class="fa-regular fa-user"></i></a><a href="account.html"><i class="fa-regular fa-heart"></i></a><a href="checkout.html"><i class="fa-solid fa-bag-shopping"></i><span class="cartn">3</span></a></div>
+</div></header>
+
+<div class="container" style="padding-top:26px">
+  <div class="cellmuted"><a href="index.html">Home</a> / Shop / <b style="color:var(--ink)">Women</b></div>
+  <h1 style="font-size:40px;margin:8px 0 4px">Women’s Collection</h1>
+  <p class="muted">128 pieces · Autumn 2026</p>
+</div>
+
+<div class="container"><div class="shop">
+  <aside class="filters">
+    <div class="fg"><h4>Category</h4>
+      <label><input type="checkbox" checked> Shirts &amp; Tops <span class="muted" style="margin-left:auto">(34)</span></label>
+      <label><input type="checkbox"> Dresses <span class="muted" style="margin-left:auto">(22)</span></label>
+      <label><input type="checkbox"> Knitwear <span class="muted" style="margin-left:auto">(28)</span></label>
+      <label><input type="checkbox"> Trousers <span class="muted" style="margin-left:auto">(19)</span></label>
+      <label><input type="checkbox"> Outerwear <span class="muted" style="margin-left:auto">(25)</span></label>
+    </div>
+    <div class="fg"><h4>Size</h4><div class="sizes"><span class="s">XS</span><span class="s on">S</span><span class="s on">M</span><span class="s">L</span><span class="s">XL</span></div></div>
+    <div class="fg"><h4>Colour</h4><div class="swatches" style="gap:10px">
+      <span class="sw" style="width:26px;height:26px;background:#1c1917"></span><span class="sw" style="width:26px;height:26px;background:#e8e2d5;outline:2px solid var(--accent);outline-offset:2px"></span>
+      <span class="sw" style="width:26px;height:26px;background:#a8735a"></span><span class="sw" style="width:26px;height:26px;background:#4a6785"></span>
+      <span class="sw" style="width:26px;height:26px;background:#7d5a44"></span><span class="sw" style="width:26px;height:26px;background:#8a8178"></span></div></div>
+    <div class="fg"><h4>Price</h4>
+      <label><input type="checkbox"> Under $50</label><label><input type="checkbox" checked> $50 – $100</label><label><input type="checkbox" checked> $100 – $200</label><label><input type="checkbox"> $200+</label></div>
+    <div class="fg" style="border:none"><h4>Availability</h4><label><input type="checkbox" checked> In stock</label><label><input type="checkbox"> On sale</label></div>
+  </aside>
+
+  <div>
+    <div style="display:flex;align-items:center;gap:12px;margin-bottom:18px">
+      <div class="chips"><span class="chip">Size: S <i class="fa-solid fa-xmark"></i></span><span class="chip">Size: M <i class="fa-solid fa-xmark"></i></span><span class="chip">$50–$200 <i class="fa-solid fa-xmark"></i></span></div>
+      <div style="margin-left:auto;display:flex;align-items:center;gap:8px" class="cellmuted">Sort:
+        <select style="border:1px solid var(--line2);border-radius:8px;padding:7px 10px;font-family:var(--sans);font-size:13px"><option>Featured</option><option>Newest</option><option>Price: low → high</option><option>Best selling</option></select></div>
+    </div>
+    <div class="pgrid" style="grid-template-columns:repeat(3,1fr)">
+      <div class="pcard"><div class="ph"><span class="flag badge b-accent">New</span><span class="fav"><i class="fa-regular fa-heart"></i></span><a href="product.html"><img src="images/u1.jpg" alt=""></a></div><div class="pb"><div class="pcat">Shirts</div><div class="pname"><a href="product.html">Linen Blend Shirt</a></div><div class="price">$68</div></div></div>
+      <div class="pcard"><div class="ph"><span class="flag badge b-bad">-19%</span><span class="fav"><i class="fa-regular fa-heart"></i></span><a href="product.html"><img src="images/u9.jpg" alt=""></a></div><div class="pb"><div class="pcat">Knitwear</div><div class="pname"><a href="product.html">Cashmere Sweater</a></div><div class="price">$145 <s>$180</s></div></div></div>
+      <div class="pcard"><div class="ph"><span class="fav"><i class="fa-regular fa-heart"></i></span><a href="product.html"><img src="images/u7.jpg" alt=""></a></div><div class="pb"><div class="pcat">Dresses</div><div class="pname"><a href="product.html">Cotton Poplin Dress</a></div><div class="price">$110</div></div></div>
+      <div class="pcard"><div class="ph"><span class="fav"><i class="fa-regular fa-heart"></i></span><a href="product.html"><img src="images/u12.jpg" alt=""></a></div><div class="pb"><div class="pcat">Trousers</div><div class="pname"><a href="product.html">Wide-Leg Trousers</a></div><div class="price">$92</div></div></div>
+      <div class="pcard"><div class="ph"><span class="flag badge b-accent">New</span><span class="fav"><i class="fa-regular fa-heart"></i></span><a href="product.html"><img src="images/u6.jpg" alt=""></a></div><div class="pb"><div class="pcat">Outerwear</div><div class="pname"><a href="product.html">Tailored Wool Blazer</a></div><div class="price">$220</div></div></div>
+      <div class="pcard"><div class="ph"><span class="fav"><i class="fa-regular fa-heart"></i></span><a href="product.html"><img src="images/u8.jpg" alt=""></a></div><div class="pb"><div class="pcat">Skirts</div><div class="pname"><a href="product.html">Silk Slip Skirt</a></div><div class="price">$88</div></div></div>
+      <div class="pcard"><div class="ph"><span class="flag badge b-warn">Low stock</span><span class="fav"><i class="fa-regular fa-heart"></i></span><a href="product.html"><img src="images/u13.jpg" alt=""></a></div><div class="pb"><div class="pcat">Outerwear</div><div class="pname"><a href="product.html">Oversized Denim Jacket</a></div><div class="price">$128</div></div></div>
+      <div class="pcard"><div class="ph"><span class="fav"><i class="fa-regular fa-heart"></i></span><a href="product.html"><img src="images/u5.jpg" alt=""></a></div><div class="pb"><div class="pcat">Knitwear</div><div class="pname"><a href="product.html">Ribbed Turtleneck</a></div><div class="price">$58</div></div></div>
+      <div class="pcard"><div class="ph"><span class="fav"><i class="fa-regular fa-heart"></i></span><a href="product.html"><img src="images/u14.jpg" alt=""></a></div><div class="pb"><div class="pcat">Tops</div><div class="pname"><a href="product.html">Boxy Cotton Tee</a></div><div class="price">$42</div></div></div>
+      <div class="pcard"><div class="ph"><span class="fav"><i class="fa-regular fa-heart"></i></span><a href="product.html"><img src="images/u15.jpg" alt=""></a></div><div class="pb"><div class="pcat">Dresses</div><div class="pname"><a href="product.html">Midi Wrap Dress</a></div><div class="price">$135</div></div></div>
+      <div class="pcard"><div class="ph"><span class="fav"><i class="fa-regular fa-heart"></i></span><a href="product.html"><img src="images/u11.jpg" alt=""></a></div><div class="pb"><div class="pcat">Trousers</div><div class="pname"><a href="product.html">Pleated Chinos</a></div><div class="price">$78</div></div></div>
+      <div class="pcard"><div class="ph"><span class="flag badge b-accent">New</span><span class="fav"><i class="fa-regular fa-heart"></i></span><a href="product.html"><img src="images/u4.jpg" alt=""></a></div><div class="pb"><div class="pcat">Outerwear</div><div class="pname"><a href="product.html">Belted Trench Coat</a></div><div class="price">$245</div></div></div>
+    </div>
+    <div class="center" style="margin:38px 0 60px"><a href="#" class="btn btn-o btn-lg">Load more</a></div>
+  </div>
+</div></div>
+
+<footer class="foot"><div class="container"><div class="bot" style="border:none;padding-top:0"><span>© 2026 ÉLAN Apparel · Prototype</span><span>Instagram · Facebook · TikTok</span></div></div></footer>
+</body></html>
