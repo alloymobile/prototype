@@ -27,15 +27,37 @@
   </div>
 </div></header>
 
-<section class="hero">
-  <img src="images/u3.jpg" alt="">
-  <div class="veil"></div>
-  <div class="container"><div class="h-in">
-    <span class="tag" style="color:#e6c3af">New · Autumn Collection 2026</span>
-    <h1>Clothes made to be lived in.</h1>
-    <p>Considered essentials in natural fabrics — designed in-house, delivered to your door.</p>
-    <a href="shop.html" class="btn btn-a btn-lg">Shop the collection <i class="fa-solid fa-arrow-right"></i></a>
-  </div></div>
+<section class="hslider" id="hero">
+  <div class="slide active">
+    <img src="images/u3.jpg" alt=""><div class="veil"></div>
+    <div class="container"><div class="h-in">
+      <span class="tag" style="color:#e6c3af">New · Autumn Collection 2026</span>
+      <h1>Clothes made to be lived in.</h1>
+      <p>Considered essentials in natural fabrics — designed in-house, delivered to your door.</p>
+      <a href="shop.html" class="btn btn-a btn-lg">Shop the collection <i class="fa-solid fa-arrow-right"></i></a>
+    </div></div>
+  </div>
+  <div class="slide">
+    <img src="images/u17.jpg" alt=""><div class="veil"></div>
+    <div class="container"><div class="h-in">
+      <span class="tag" style="color:#e6c3af">Just landed</span>
+      <h1>Warmth, reimagined.</h1>
+      <p>The new knitwear edit — cashmere, merino and cotton, made to layer beautifully.</p>
+      <a href="shop.html" class="btn btn-a btn-lg">Explore knitwear <i class="fa-solid fa-arrow-right"></i></a>
+    </div></div>
+  </div>
+  <div class="slide">
+    <img src="images/u18.jpg" alt=""><div class="veil"></div>
+    <div class="container"><div class="h-in">
+      <span class="tag" style="color:#e6c3af">The Tailoring Edit</span>
+      <h1>Sharp lines, soft fabrics.</h1>
+      <p>Modern tailoring that moves with you — from the desk to dinner and beyond.</p>
+      <a href="shop.html" class="btn btn-a btn-lg">Shop tailoring <i class="fa-solid fa-arrow-right"></i></a>
+    </div></div>
+  </div>
+  <button class="nav prev" onclick="heroGo(-1)" aria-label="Previous"><i class="fa-solid fa-chevron-left"></i></button>
+  <button class="nav next" onclick="heroGo(1)" aria-label="Next"><i class="fa-solid fa-chevron-right"></i></button>
+  <div class="dots" id="heroDots"></div>
 </section>
 
 <section class="sec container">
@@ -120,4 +142,30 @@
   </div>
   <div class="bot"><span>© 2026 ÉLAN Apparel · Prototype</span><span>Instagram · Facebook · TikTok · Pinterest</span></div>
 </div></footer>
+
+<script>
+(function(){
+  var slides=document.querySelectorAll('.hslider .slide');
+  var dotsWrap=document.getElementById('heroDots');
+  var hero=document.getElementById('hero');
+  var i=0,timer;
+  slides.forEach(function(_,k){
+    var d=document.createElement('button');
+    d.className='dot'+(k===0?' active':'');
+    d.setAttribute('aria-label','Slide '+(k+1));
+    d.onclick=function(){show(k);reset();};
+    dotsWrap.appendChild(d);
+  });
+  var dots=dotsWrap.querySelectorAll('.dot');
+  function show(n){
+    i=(n+slides.length)%slides.length;
+    slides.forEach(function(s,k){s.classList.toggle('active',k===i);dots[k].classList.toggle('active',k===i);});
+  }
+  window.heroGo=function(step){show(i+step);reset();};
+  function reset(){clearInterval(timer);timer=setInterval(function(){show(i+1);},5000);}
+  reset();
+  hero.addEventListener('mouseenter',function(){clearInterval(timer);});
+  hero.addEventListener('mouseleave',reset);
+})();
+</script>
 </body></html>
